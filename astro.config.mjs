@@ -1,4 +1,5 @@
 import { defineConfig } from 'astro/config';
+import { fileURLToPath } from 'node:url';
 import sitemap from '@astrojs/sitemap';
 import remarkMath from 'remark-math';
 import rehypeMathjax from 'rehype-mathjax/chtml';
@@ -6,6 +7,15 @@ import rehypeMathjax from 'rehype-mathjax/chtml';
 export default defineConfig({
   site: 'https://ryan-gwo.github.io',
   integrations: [
+    {
+      name: 'isolated-optimizer-cache',
+      hooks: {
+        'astro:config:setup': ({ command, config, updateConfig }) => {
+          // A check/build must not replace a running dev server's optimized modules.
+          updateConfig({ vite: { cacheDir: fileURLToPath(new URL(`node_modules/.vite/${command}/`, config.root)) } });
+        },
+      },
+    },
     sitemap({
       filter: (page) => !new URL(page).pathname.endsWith('/publications/'),
     }),

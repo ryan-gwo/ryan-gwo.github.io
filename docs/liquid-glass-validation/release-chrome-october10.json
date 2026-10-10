@@ -1,0 +1,7558 @@
+{
+  "date": "2026-10-10",
+  "motions": [
+    {
+      "label": "rate-1-adjacent",
+      "frames": [
+        {
+          "t": 12.90000002384204,
+          "started": true,
+          "x": 0,
+          "width": 138,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 29.50000002384195,
+          "started": true,
+          "x": 4.294044171621238,
+          "width": 137.53125,
+          "height": 44.390621185302734,
+          "elevation": 0.02788582526927852,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 46.20000002384177,
+          "started": true,
+          "x": 18.591707397026838,
+          "width": 135.859375,
+          "height": 45.71875,
+          "elevation": 0.12273476719205945,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 62.90000002384204,
+          "started": true,
+          "x": 37.30276961045992,
+          "width": 133.234375,
+          "height": 47.515625,
+          "elevation": 0.2501218226321794,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 79.50000002384195,
+          "started": true,
+          "x": 56.48491143809693,
+          "width": 130.046875,
+          "height": 49.40625,
+          "elevation": 0.38488875777188325,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 96.20000002384177,
+          "started": true,
+          "x": 73.82927019547063,
+          "width": 126.765625,
+          "height": 51.203125,
+          "elevation": 0.5117546306729449,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 112.90000002384204,
+          "started": true,
+          "x": 88.48519994153797,
+          "width": 123.71875,
+          "height": 52.781253814697266,
+          "elevation": 0.6246787742053201,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 129.60000002384186,
+          "started": true,
+          "x": 100.03759537411175,
+          "width": 121.203125,
+          "height": 54.124996185302734,
+          "elevation": 0.7198110872963445,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 146.20000002384177,
+          "started": true,
+          "x": 108.64835009070529,
+          "width": 119.328125,
+          "height": 55.21875,
+          "elevation": 0.7969280989682362,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 162.90000002384204,
+          "started": true,
+          "x": 114.69430276131891,
+          "width": 118.0625,
+          "height": 56.0625,
+          "elevation": 0.8571018504789235,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 179.50000002384195,
+          "started": true,
+          "x": 118.74435192710547,
+          "width": 117.328125,
+          "height": 56.703125,
+          "elevation": 0.9032251772146473,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 196.20000002384177,
+          "started": true,
+          "x": 121.23821454528564,
+          "width": 116.984375,
+          "height": 57.1875,
+          "elevation": 0.9371558862554935,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 212.80000002384168,
+          "started": true,
+          "x": 123.37528967255633,
+          "width": 115.4375,
+          "height": 56.890625,
+          "elevation": 0.9165819357155942,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 229.50000002384195,
+          "started": true,
+          "x": 126.75775892093492,
+          "width": 110.078125,
+          "height": 54.765625,
+          "elevation": 0.7647622606236404,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 246.20000002384177,
+          "started": true,
+          "x": 130.19785998914728,
+          "width": 103.75,
+          "height": 52.078125,
+          "elevation": 0.5743457385294464,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 262.90000002384204,
+          "started": true,
+          "x": 133.05142146194862,
+          "width": 98.078125,
+          "height": 49.609375,
+          "elevation": 0.3992633967667962,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 279.50000002384195,
+          "started": true,
+          "x": 135.15694784567836,
+          "width": 93.609375,
+          "height": 47.640625,
+          "elevation": 0.2595097523186697,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 296.20000002384177,
+          "started": true,
+          "x": 136.56757858095173,
+          "width": 90.421875,
+          "height": 46.21875,
+          "elevation": 0.15821439017054234,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 312.8000000238417,
+          "started": true,
+          "x": 137.4431594363933,
+          "width": 88.28125,
+          "height": 45.250003814697266,
+          "elevation": 0.08904760799958633,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 329.50000002384195,
+          "started": true,
+          "x": 137.92663733821655,
+          "width": 86.953125,
+          "height": 44.625,
+          "elevation": 0.0453581216299094,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 346.20000002384177,
+          "started": true,
+          "x": 138.1576382141532,
+          "width": 86.171875,
+          "height": 44.265625,
+          "elevation": 0.01928791138444726,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 362.90000002384204,
+          "started": true,
+          "x": 138.23497216772026,
+          "width": 85.765625,
+          "height": 44.0625,
+          "elevation": 0.005096580315705134,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 379.5000000238415,
+          "started": true,
+          "x": 138.20185245200895,
+          "width": 85.65625,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 396.2000000238422,
+          "started": true,
+          "x": 138.11864410305398,
+          "width": 85.6875,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 412.8000000238417,
+          "started": true,
+          "x": 138.06117999399538,
+          "width": 85.703125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 429.5000000238415,
+          "started": true,
+          "x": 138.02413117041223,
+          "width": 85.71875,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 446.2000000238422,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 462.90000002384204,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 479.5000000238415,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 496.2000000238422,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 512.900000023842,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 529.6000000238419,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 546.2000000238422,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 562.8000000238417,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 579.6000000238419,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 596.1000000238419,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 612.8000000238417,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 629.5000000238415,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 646.2000000238422,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 662.8000000238417,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 679.5000000238415,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 696.2000000238422,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 712.900000023842,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 729.6000000238419,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 746.2000000238422,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 762.900000023842,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 779.5000000238415,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 796.2000000238422,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 812.8000000238417,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 829.5000000238415,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 846.2000000238422,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 862.8000000238417,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 879.5000000238415,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 896.2000000238422,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 912.8000000238417,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 929.5000000238415,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 946.1000000238419,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 962.8000000238417,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 979.5000000238415,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 996.2000000238422,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1012.900000023842,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1029.5000000238415,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1046.1000000238419,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1062.8000000238417,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1079.5000000238415,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1096.2000000238422,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1112.900000023842,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1129.5000000238415,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1146.1000000238419,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1162.8000000238417,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1179.5000000238415,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1196.2000000238422,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1212.8000000238417,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1229.5000000238415,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1246.2000000238422,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1262.8000000238417,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1279.5000000238415,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1296.2000000238422,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1312.8000000238417,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1329.5000000238415,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1346.1000000238419,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1362.8000000238417,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1379.400000023842,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1396.1000000238419,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1412.8000000238417,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1429.400000023842,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1446.2000000238422,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1462.8000000238417,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1479.5000000238415,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1496.2000000238422,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1512.8000000238417,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1529.5000000238415,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1546.1000000238419,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1562.8000000238417,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1579.5000000238415,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1596.1000000238419,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1612.8000000238417,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1629.5000000238415,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1646.1000000238419,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1662.8000000238417,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1679.5000000238415,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1696.2000000238422,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1712.8000000238417,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1729.400000023842,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1746.1000000238419,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1762.8000000238417,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        }
+      ],
+      "distinctPositions": 22,
+      "peakMs": 196.20000002384177,
+      "lastActiveMs": 429.5000000238415
+    },
+    {
+      "label": "rate-1-long",
+      "frames": [
+        {
+          "t": 13.100000035762605,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 29.800000035762423,
+          "started": true,
+          "x": 148.19347375181798,
+          "width": 86.953125,
+          "height": 44.390621185302734,
+          "elevation": 0.02870513471934888,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 46.50000003576315,
+          "started": true,
+          "x": 181.34573931894838,
+          "width": 91.0625,
+          "height": 45.75000762939453,
+          "elevation": 0.12483234848020763,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 63.100000035762605,
+          "started": true,
+          "x": 223.6030756107208,
+          "width": 96.578125,
+          "height": 47.546875,
+          "elevation": 0.2525341706438814,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 79.70000003576297,
+          "started": true,
+          "x": 265.7906459276076,
+          "width": 102.4375,
+          "height": 49.437496185302734,
+          "elevation": 0.3864801961338836,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 96.50000003576315,
+          "started": true,
+          "x": 303.47231158981714,
+          "width": 108,
+          "height": 51.218746185302734,
+          "elevation": 0.5132040241803465,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 113.1000000357626,
+          "started": true,
+          "x": 334.98744466658826,
+          "width": 113,
+          "height": 52.8125,
+          "elevation": 0.6265486736439803,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 129.70000003576297,
+          "started": true,
+          "x": 359.23515529151,
+          "width": 117.15625,
+          "height": 54.140628814697266,
+          "elevation": 0.7208396591163568,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 146.4000000357628,
+          "started": true,
+          "x": 377.1958264283537,
+          "width": 120.515625,
+          "height": 55.21875,
+          "elevation": 0.7973378871161563,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 163.1000000357626,
+          "started": true,
+          "x": 389.91463282625205,
+          "width": 123.125,
+          "height": 56.0625,
+          "elevation": 0.8577350068174998,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 179.80000003576242,
+          "started": true,
+          "x": 397.3517048305992,
+          "width": 125.078125,
+          "height": 56.71875,
+          "elevation": 0.9036998081124825,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 196.4000000357628,
+          "started": true,
+          "x": 395.9356925603593,
+          "width": 126.5,
+          "height": 57.1875,
+          "elevation": 0.9376746161727725,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 213.1000000357626,
+          "started": true,
+          "x": 396.60396211109213,
+          "width": 125.828125,
+          "height": 56.875,
+          "elevation": 0.9153312176383243,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 229.80000003576242,
+          "started": true,
+          "x": 402.00207020401876,
+          "width": 120.421875,
+          "height": 54.718753814697266,
+          "elevation": 0.7614487781324323,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 246.4000000357628,
+          "started": true,
+          "x": 408.74086446049336,
+          "width": 113.6875,
+          "height": 52.03125,
+          "elevation": 0.5709678670201135,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 263.00000003576315,
+          "started": true,
+          "x": 414.90314996656684,
+          "width": 107.53125,
+          "height": 49.593746185302734,
+          "elevation": 0.3973631123561458,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 279.8000000357624,
+          "started": true,
+          "x": 419.83208762950494,
+          "width": 102.59375,
+          "height": 47.640621185302734,
+          "elevation": 0.25878989788445006,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 296.50000003576315,
+          "started": true,
+          "x": 422.6421231854334,
+          "width": 98.953125,
+          "height": 46.203121185302734,
+          "elevation": 0.15670336974423837,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 313.1000000357626,
+          "started": true,
+          "x": 423.35685750425245,
+          "width": 96.515625,
+          "height": 45.23438262939453,
+          "elevation": 0.08805954893052394,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 329.8000000357624,
+          "started": true,
+          "x": 423.6623253242361,
+          "width": 94.953125,
+          "height": 44.62500762939453,
+          "elevation": 0.04475188784134644,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 346.4000000357628,
+          "started": true,
+          "x": 423.72467584056017,
+          "width": 94.03125,
+          "height": 44.265628814697266,
+          "elevation": 0.01894401715156794,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 363.00000003576315,
+          "started": true,
+          "x": 423.6588236649257,
+          "width": 93.53125,
+          "height": 44.0625,
+          "elevation": 0.004978719355735306,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 379.8000000357624,
+          "started": true,
+          "x": 423.50953460370306,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 396.4000000357628,
+          "started": true,
+          "x": 423.3362827411622,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 413.00000003576315,
+          "started": true,
+          "x": 423.2189973305245,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 429.8000000357624,
+          "started": true,
+          "x": 423.1428853196703,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 446.4000000357628,
+          "started": true,
+          "x": 423.09652408808205,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 463.1000000357626,
+          "started": true,
+          "x": 423.07182146579197,
+          "width": 93.328125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 479.70000003576297,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 496.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 513.0000000357632,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 529.8000000357624,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 546.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 563.1000000357626,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 579.8000000357624,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 596.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 613.1000000357626,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 629.700000035763,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 646.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 663.0000000357632,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 679.8000000357624,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 696.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 713.1000000357626,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 729.8000000357624,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 746.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 763.1000000357626,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 779.700000035763,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 796.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 813.1000000357626,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 829.700000035763,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 846.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 863.1000000357626,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 879.8000000357624,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 896.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 913.1000000357626,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 929.8000000357624,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 946.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 963.1000000357626,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 979.8000000357624,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 996.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1013.1000000357626,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1029.700000035763,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1046.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1063.1000000357626,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1079.700000035763,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1096.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1113.1000000357626,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1129.700000035763,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1146.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1163.0000000357632,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1179.700000035763,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1196.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1213.1000000357626,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1229.700000035763,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1246.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1263.1000000357626,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1279.700000035763,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1296.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1313.1000000357626,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1329.700000035763,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1346.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1363.0000000357632,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1379.700000035763,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1396.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1413.1000000357626,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1429.700000035763,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1446.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1463.0000000357632,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1479.700000035763,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1496.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1513.1000000357626,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1529.700000035763,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1546.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1563.0000000357632,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1579.700000035763,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1596.3000000357624,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1613.0000000357632,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1629.700000035763,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1646.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1663.0000000357632,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1679.700000035763,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1696.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1713.1000000357626,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1729.700000035763,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1746.4000000357628,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1763.1000000357626,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1779.700000035763,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        }
+      ],
+      "distinctPositions": 23,
+      "peakMs": 196.4000000357628,
+      "lastActiveMs": 463.1000000357626
+    },
+    {
+      "label": "rate-0.8-adjacent",
+      "frames": [
+        {
+          "t": 13.29999998807898,
+          "started": true,
+          "x": 0,
+          "width": 138,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 29.89999998807889,
+          "started": true,
+          "x": 3.0066126285162085,
+          "width": 137.67185974121094,
+          "height": 44.265625,
+          "elevation": 0.019478438890513705,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 46.59999998807916,
+          "started": true,
+          "x": 13.09423968971221,
+          "width": 136.53125,
+          "height": 45.203121185302734,
+          "elevation": 0.08598831373911986,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 63.19999998807907,
+          "started": true,
+          "x": 27.094450540871406,
+          "width": 134.734375,
+          "height": 46.53125762939453,
+          "elevation": 0.18017589164127246,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 79.89999998807889,
+          "started": true,
+          "x": 42.42624362515316,
+          "width": 132.4375,
+          "height": 48.015621185302734,
+          "elevation": 0.28565962334374895,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 96.49999998807925,
+          "started": true,
+          "x": 57.65983457706568,
+          "width": 129.84375,
+          "height": 49.53125,
+          "elevation": 0.39331029662354966,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 113.19999998807907,
+          "started": true,
+          "x": 71.6165632462058,
+          "width": 127.203125,
+          "height": 50.96875,
+          "elevation": 0.4952279062607152,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 129.8999999880789,
+          "started": true,
+          "x": 83.91357004920683,
+          "width": 124.6875,
+          "height": 52.28125,
+          "elevation": 0.5887159583190789,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 146.49999998807925,
+          "started": true,
+          "x": 94.23739468217602,
+          "width": 122.484375,
+          "height": 53.4375,
+          "elevation": 0.6711601777794844,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 163.19999998807907,
+          "started": true,
+          "x": 102.54469460524169,
+          "width": 120.65625,
+          "height": 54.4375,
+          "elevation": 0.7415492952917733,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 179.8999999880789,
+          "started": true,
+          "x": 109.07876599837527,
+          "width": 119.234375,
+          "height": 55.265621185302734,
+          "elevation": 0.8009991206476592,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 196.59999998807916,
+          "started": true,
+          "x": 114.00715961704168,
+          "width": 118.203125,
+          "height": 55.953125,
+          "elevation": 0.8498676481772809,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 213.19999998807907,
+          "started": true,
+          "x": 117.58661028148532,
+          "width": 117.515625,
+          "height": 56.515625,
+          "elevation": 0.8892729622590204,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 229.8999999880789,
+          "started": true,
+          "x": 120.06318416012621,
+          "width": 117.125,
+          "height": 56.953125,
+          "elevation": 0.9202948562147646,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 246.49999998807925,
+          "started": true,
+          "x": 121.70529307090153,
+          "width": 116.9375,
+          "height": 57.296875,
+          "elevation": 0.9445546388908423,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 263.19999998807907,
+          "started": true,
+          "x": 123.56408342277884,
+          "width": 115.1875,
+          "height": 56.796871185302734,
+          "elevation": 0.9098633458269758,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 279.8999999880789,
+          "started": true,
+          "x": 126.28619649312637,
+          "width": 110.890625,
+          "height": 55.093753814697266,
+          "elevation": 0.788704395989817,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 296.49999998807925,
+          "started": true,
+          "x": 129.10345702861616,
+          "width": 105.828125,
+          "height": 52.96875,
+          "elevation": 0.6375594333758116,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 313.19999998807907,
+          "started": true,
+          "x": 131.61052575027307,
+          "width": 100.984375,
+          "height": 50.89063262939453,
+          "elevation": 0.48952391111791727,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 329.8999999880789,
+          "started": true,
+          "x": 133.67882263858237,
+          "width": 96.78125,
+          "height": 49.046875,
+          "elevation": 0.3586952235491506,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 346.49999998807925,
+          "started": true,
+          "x": 135.2660741794537,
+          "width": 93.375,
+          "height": 47.546871185302734,
+          "elevation": 0.2519495020626618,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 363.19999998807907,
+          "started": true,
+          "x": 136.41069707059881,
+          "width": 90.796875,
+          "height": 46.390625,
+          "elevation": 0.1699428909033301,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 379.799999988079,
+          "started": true,
+          "x": 137.2004924155227,
+          "width": 88.890625,
+          "height": 45.53125762939453,
+          "elevation": 0.10903608908986492,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 396.59999998807916,
+          "started": true,
+          "x": 137.70606833880458,
+          "width": 87.578125,
+          "height": 44.921875,
+          "elevation": 0.0661915136091811,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 413.19999998807907,
+          "started": true,
+          "x": 138.0095738623354,
+          "width": 86.6875,
+          "height": 44.515625,
+          "elevation": 0.03681181062895163,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 429.799999988079,
+          "started": true,
+          "x": 138.16652189372985,
+          "width": 86.140625,
+          "height": 44.25,
+          "elevation": 0.018045264912899123,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 446.59999998807916,
+          "started": true,
+          "x": 138.23046457868108,
+          "width": 85.8125,
+          "height": 44.078125,
+          "elevation": 0.006541326940177572,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 463.19999998807907,
+          "started": true,
+          "x": 138.23673338754523,
+          "width": 85.640625,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 479.8999999880789,
+          "started": true,
+          "x": 138.1596277039805,
+          "width": 85.671875,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 496.49999998807925,
+          "started": true,
+          "x": 138.1009788827608,
+          "width": 85.6875,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 513.0999999880787,
+          "started": true,
+          "x": 138.0583312997634,
+          "width": 85.703125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 529.8999999880789,
+          "started": true,
+          "x": 138.0282404386943,
+          "width": 85.71875,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 546.4999999880793,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 563.1999999880791,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 579.8999999880789,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 596.4999999880793,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 613.1999999880791,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 629.7999999880794,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 646.4999999880793,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 663.1999999880791,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 679.8999999880789,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 696.4999999880793,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 713.1999999880791,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 729.8999999880789,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 746.4999999880793,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 763.1999999880791,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 779.7999999880794,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 796.4999999880793,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 813.1999999880791,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 829.8999999880789,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 846.4999999880793,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 863.1999999880791,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 879.7999999880794,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 896.4999999880793,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 913.1999999880791,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 929.8999999880789,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 946.4999999880793,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 963.1999999880791,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 979.7999999880794,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 996.4999999880793,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1013.0999999880787,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1029.899999988079,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1046.4999999880793,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1063.199999988079,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1079.7999999880794,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1096.4999999880793,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1113.199999988079,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1129.7999999880794,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1146.4999999880793,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1163.199999988079,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1179.7999999880794,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1196.4999999880793,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1213.199999988079,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1229.899999988079,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1246.4999999880793,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1263.0999999880787,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1279.899999988079,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1296.4999999880793,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1313.0999999880787,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1329.7999999880794,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1346.4999999880793,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1363.199999988079,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1379.899999988079,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1396.4999999880793,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1413.199999988079,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1429.7999999880794,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1446.4999999880793,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1463.199999988079,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1479.7999999880794,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1496.4999999880793,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1513.199999988079,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1529.7999999880794,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1546.4999999880793,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1563.0999999880787,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1579.899999988079,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1596.4999999880793,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1613.199999988079,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1629.7999999880794,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1646.399999988079,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1663.0999999880787,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1679.7999999880794,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1696.4999999880793,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1713.199999988079,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1729.7999999880794,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1746.4999999880793,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1763.0999999880787,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1779.7999999880794,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        }
+      ],
+      "distinctPositions": 26,
+      "peakMs": 246.49999998807925,
+      "lastActiveMs": 529.8999999880789
+    },
+    {
+      "label": "rate-0.8-long",
+      "frames": [
+        {
+          "t": 12.899999999999636,
+          "started": true,
+          "x": 138,
+          "width": 85.734375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 29.699999999999818,
+          "started": true,
+          "x": 144.54764017613235,
+          "width": 86.515625,
+          "height": 44.25,
+          "elevation": 0.018374381646585336,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 46.30000000000018,
+          "started": true,
+          "x": 167.7565859697214,
+          "width": 89.359375,
+          "height": 45.1875,
+          "elevation": 0.08498960517510534,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 63,
+          "started": true,
+          "x": 199.28906327860605,
+          "width": 93.375,
+          "height": 46.5,
+          "elevation": 0.17834055249667946,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 79.69999999999982,
+          "started": true,
+          "x": 233.8310711681395,
+          "width": 97.96875,
+          "height": 48,
+          "elevation": 0.28436311397896874,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 96.30000000000018,
+          "started": true,
+          "x": 267.49212555594727,
+          "width": 102.671875,
+          "height": 49.515625,
+          "elevation": 0.392041224378078,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 113,
+          "started": true,
+          "x": 297.9296694929563,
+          "width": 107.15625,
+          "height": 50.953125,
+          "elevation": 0.4940477113728058,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 129.60000000000036,
+          "started": true,
+          "x": 324.4363069936257,
+          "width": 111.296875,
+          "height": 52.265625,
+          "elevation": 0.5876592882205951,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 146.30000000000018,
+          "started": true,
+          "x": 346.3567985138109,
+          "width": 114.921875,
+          "height": 53.421875,
+          "elevation": 0.6697817459810232,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 162.89999999999964,
+          "started": true,
+          "x": 364.0815238617133,
+          "width": 118.03125,
+          "height": 54.42188262939453,
+          "elevation": 0.7407694453264688,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 179.60000000000036,
+          "started": true,
+          "x": 377.7930920450532,
+          "width": 120.625,
+          "height": 55.25,
+          "elevation": 0.8000275104275191,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 196.19999999999982,
+          "started": true,
+          "x": 388.18889115214387,
+          "width": 122.75,
+          "height": 55.953125,
+          "elevation": 0.8490768619892987,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 212.89999999999964,
+          "started": true,
+          "x": 395.71348110180344,
+          "width": 124.4375,
+          "height": 56.5,
+          "elevation": 0.8884302496179858,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 229.60000000000036,
+          "started": true,
+          "x": 396.67661155429715,
+          "width": 125.75,
+          "height": 56.937496185302734,
+          "elevation": 0.9197989911459774,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 246.19999999999982,
+          "started": true,
+          "x": 395.6691292755246,
+          "width": 126.765625,
+          "height": 57.28125,
+          "elevation": 0.944173265586161,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 262.89999999999964,
+          "started": true,
+          "x": 396.7380885623518,
+          "width": 125.6875,
+          "height": 56.828125,
+          "elevation": 0.9114604149497303,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 279.60000000000036,
+          "started": true,
+          "x": 400.9504841540646,
+          "width": 121.484375,
+          "height": 55.140621185302734,
+          "elevation": 0.7912737683736647,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 296.3000000000002,
+          "started": true,
+          "x": 406.2837703770134,
+          "width": 116.140625,
+          "height": 53.015621185302734,
+          "elevation": 0.6403225035207535,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 312.89999999999964,
+          "started": true,
+          "x": 411.5697082019127,
+          "width": 110.859375,
+          "height": 50.90625,
+          "elevation": 0.49122046195025526,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 329.60000000000036,
+          "started": true,
+          "x": 416.2013891196729,
+          "width": 106.234375,
+          "height": 49.078125,
+          "elevation": 0.360840263031938,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 346.3000000000002,
+          "started": true,
+          "x": 420.0151662007603,
+          "width": 102.421875,
+          "height": 47.562503814697266,
+          "elevation": 0.2536476956915403,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 363,
+          "started": true,
+          "x": 422.4735434707957,
+          "width": 99.46875,
+          "height": 46.390625,
+          "elevation": 0.170796617067468,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 379.60000000000036,
+          "started": true,
+          "x": 423.15468137906987,
+          "width": 97.28125,
+          "height": 45.53125,
+          "elevation": 0.10965186186619179,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 396.3000000000002,
+          "started": true,
+          "x": 423.52881260322164,
+          "width": 95.75,
+          "height": 44.9375,
+          "elevation": 0.06661832687251765,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 412.89999999999964,
+          "started": true,
+          "x": 423.69437576160146,
+          "width": 94.6875,
+          "height": 44.515628814697266,
+          "elevation": 0.03723492670370245,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 429.60000000000036,
+          "started": true,
+          "x": 423.7240056143896,
+          "width": 94.015625,
+          "height": 44.249996185302734,
+          "elevation": 0.018312117495251367,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 446.3000000000002,
+          "started": true,
+          "x": 423.6745318244856,
+          "width": 93.59375,
+          "height": 44.078125,
+          "elevation": 0.006646375367274693,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 463,
+          "started": true,
+          "x": 423.58555519680317,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0.000030203623473913795,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 479.60000000000036,
+          "started": true,
+          "x": 423.4251999889137,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 496.3000000000002,
+          "started": true,
+          "x": 423.30423110269055,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 512.8999999999996,
+          "started": true,
+          "x": 423.2151514353121,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 529.6000000000004,
+          "started": true,
+          "x": 423.15270959661666,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 546.3000000000002,
+          "started": true,
+          "x": 423.11037554811844,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 562.8999999999996,
+          "started": true,
+          "x": 423.0835761201117,
+          "width": 93.328125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 579.6000000000004,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 596.1999999999998,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 612.8999999999996,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 629.6000000000004,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 646.3000000000002,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 662.8999999999996,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 679.6000000000004,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 696.1999999999998,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 712.8999999999996,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 729.6000000000004,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 746.3000000000002,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 763,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 779.6000000000004,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 796.3000000000002,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 812.8999999999996,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 829.6000000000004,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 846.3000000000002,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 862.8999999999996,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 879.6000000000004,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 896.1999999999998,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 912.8999999999996,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 929.6000000000004,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 946.1999999999998,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 963,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 979.5,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 996.1999999999998,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1012.8999999999996,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1029.5,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1046.3000000000002,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1062.8999999999996,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1079.5,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1096.1999999999998,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1112.8999999999996,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1129.6000000000004,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1146.1999999999998,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1162.8999999999996,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1179.6000000000004,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1196.3000000000002,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1212.8999999999996,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1229.5,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1246.1999999999998,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1262.8999999999996,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1279.6000000000004,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1296.1999999999998,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1312.8999999999996,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1329.6000000000004,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1346.1999999999998,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1362.8999999999996,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1379.6000000000004,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1396.1999999999998,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1412.8999999999996,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1429.5,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1446.1999999999998,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1462.8000000000002,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1479.6000000000004,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1496.1999999999998,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1512.8000000000002,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1529.6000000000004,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1546.1999999999998,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1562.8999999999996,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1579.5,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1596.1999999999998,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1612.8000000000002,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1629.5,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1646.1999999999998,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1662.8999999999996,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1679.5,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1696.1999999999998,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1712.8999999999996,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1729.6000000000004,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1746.1999999999998,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1762.8999999999996,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1779.6000000000004,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        }
+      ],
+      "distinctPositions": 26,
+      "peakMs": 246.19999999999982,
+      "lastActiveMs": 562.8999999999996
+    },
+    {
+      "label": "rapid-reversal",
+      "frames": [
+        {
+          "t": 13.39999998807889,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 30.099999988078707,
+          "started": true,
+          "x": 415.49272584422175,
+          "width": 93.828125,
+          "height": 44.265625,
+          "elevation": 0.01947843882387279,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 46.69999998807907,
+          "started": true,
+          "x": 389.87927594799413,
+          "width": 95.53125,
+          "height": 45.203121185302734,
+          "elevation": 0.08648911438416085,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 63.39999998807889,
+          "started": true,
+          "x": 355.064859602267,
+          "width": 97.875,
+          "height": 46.53125762939453,
+          "elevation": 0.18017589149526336,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 80.09999998807871,
+          "started": true,
+          "x": 316.9001444975893,
+          "width": 100.5,
+          "height": 48.015625,
+          "elevation": 0.286307945685758,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 96.69999998807907,
+          "started": true,
+          "x": 279.616332896955,
+          "width": 103.109375,
+          "height": 49.53125,
+          "elevation": 0.3939445442963809,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 113.39999998807889,
+          "started": true,
+          "x": 245.77947854234736,
+          "width": 105.5625,
+          "height": 50.96875,
+          "elevation": 0.4958175076663832,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 130.0999999880787,
+          "started": true,
+          "x": 216.17302124457106,
+          "width": 107.796875,
+          "height": 52.28125,
+          "elevation": 0.5892436934140494,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 146.69999998807907,
+          "started": true,
+          "x": 191.4111231087253,
+          "width": 109.765625,
+          "height": 53.453125,
+          "elevation": 0.671618813149497,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 163.3999999880789,
+          "started": true,
+          "x": 171.48697898400772,
+          "width": 111.46875,
+          "height": 54.437496185302734,
+          "elevation": 0.7419386046735755,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 180.0999999880787,
+          "started": true,
+          "x": 155.74921333074224,
+          "width": 112.90625,
+          "height": 55.281246185302734,
+          "elevation": 0.8013222298104613,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 196.69999998807907,
+          "started": true,
+          "x": 143.76734195679143,
+          "width": 114.125,
+          "height": 55.96874237060547,
+          "elevation": 0.8501305638279456,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 213.3999999880789,
+          "started": true,
+          "x": 134.97146577654166,
+          "width": 115.109375,
+          "height": 56.515625,
+          "elevation": 0.8892729622089314,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 230.0999999880787,
+          "started": true,
+          "x": 128.6582687884278,
+          "width": 115.921875,
+          "height": 56.953125,
+          "elevation": 0.9204596445922586,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 246.69999998807907,
+          "started": true,
+          "x": 124.34147658321899,
+          "width": 116.5625,
+          "height": 57.296875,
+          "elevation": 0.9446813488723314,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 263.3999999880789,
+          "started": true,
+          "x": 122.43229528467424,
+          "width": 115.328125,
+          "height": 56.796875,
+          "elevation": 0.9093249198922404,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 280.0999999880787,
+          "started": true,
+          "x": 122.95240055469802,
+          "width": 111.3125,
+          "height": 55.078128814697266,
+          "elevation": 0.7878459241126676,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 296.69999998807907,
+          "started": true,
+          "x": 124.6951602180213,
+          "width": 106.375,
+          "height": 52.953125,
+          "elevation": 0.6366386615384839,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 313.3999999880789,
+          "started": true,
+          "x": 126.88499961129739,
+          "width": 101.546875,
+          "height": 50.875,
+          "elevation": 0.4886766536471838,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 330.0999999880787,
+          "started": true,
+          "x": 129.11068859200424,
+          "width": 97.296875,
+          "height": 49.03125,
+          "elevation": 0.35798196997152526,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 346.69999998807907,
+          "started": true,
+          "x": 131.1303411991232,
+          "width": 93.828125,
+          "height": 47.53125,
+          "elevation": 0.2513851982017625,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 363.3999999880789,
+          "started": true,
+          "x": 143.57831769923655,
+          "width": 92.484375,
+          "height": 46.8125,
+          "elevation": 0.19980040692611745,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 380.0999999880787,
+          "started": true,
+          "x": 170.6937698327992,
+          "width": 93.6875,
+          "height": 46.984375,
+          "elevation": 0.21239661557170653,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 396.69999998807907,
+          "started": true,
+          "x": 204.61811393311314,
+          "width": 96.453125,
+          "height": 47.718746185302734,
+          "elevation": 0.26516657243990915,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 413.3999999880789,
+          "started": true,
+          "x": 239.89520950199235,
+          "width": 100.046875,
+          "height": 48.78125,
+          "elevation": 0.3398159797563832,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 429.99999998807925,
+          "started": true,
+          "x": 273.6831727525872,
+          "width": 104,
+          "height": 49.96875,
+          "elevation": 0.4247761994378759,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 446.69999998807907,
+          "started": true,
+          "x": 303.74879783079894,
+          "width": 107.921875,
+          "height": 51.1875,
+          "elevation": 0.5106534057217214,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 463.29999998807943,
+          "started": true,
+          "x": 329.6068630870014,
+          "width": 111.65625,
+          "height": 52.34375,
+          "elevation": 0.5930610602612929,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 480.0999999880787,
+          "started": true,
+          "x": 350.7650318034202,
+          "width": 115,
+          "height": 53.390625,
+          "elevation": 0.6678352599513995,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 496.69999998807907,
+          "started": true,
+          "x": 367.7965005931966,
+          "width": 117.9375,
+          "height": 54.328125,
+          "elevation": 0.7346281243849935,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 513.3999999880789,
+          "started": true,
+          "x": 380.75593529904376,
+          "width": 120.421875,
+          "height": 55.140625,
+          "elevation": 0.7913285493048129,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 530.0999999880787,
+          "started": true,
+          "x": 390.4806368970953,
+          "width": 122.484375,
+          "height": 55.8125,
+          "elevation": 0.8392444260416703,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 546.6999999880791,
+          "started": true,
+          "x": 397.47277981065093,
+          "width": 124.140625,
+          "height": 56.359375,
+          "elevation": 0.8786525615378362,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 563.3999999880789,
+          "started": true,
+          "x": 396.97461861412194,
+          "width": 125.453125,
+          "height": 56.8125,
+          "elevation": 0.91027566562321,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 579.9999999880793,
+          "started": true,
+          "x": 395.9921421389444,
+          "width": 126.4375,
+          "height": 57.140625,
+          "elevation": 0.934315081816029,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 596.6999999880791,
+          "started": true,
+          "x": 397.91931285029943,
+          "width": 124.515625,
+          "height": 56.34375762939453,
+          "elevation": 0.877701930710362,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 613.3999999880789,
+          "started": true,
+          "x": 402.450018571127,
+          "width": 119.984375,
+          "height": 54.53125,
+          "elevation": 0.7487698517873488,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 629.9999999880793,
+          "started": true,
+          "x": 407.7715772897568,
+          "width": 114.65625,
+          "height": 52.42186737060547,
+          "elevation": 0.5982976616374026,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 646.6999999880791,
+          "started": true,
+          "x": 412.8524615403725,
+          "width": 109.578125,
+          "height": 50.406253814697266,
+          "elevation": 0.45506127481487874,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 663.2999999880794,
+          "started": true,
+          "x": 417.27583336011713,
+          "width": 105.15625,
+          "height": 48.64063262939453,
+          "elevation": 0.330598412279954,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 680.0999999880787,
+          "started": true,
+          "x": 420.8281300303779,
+          "width": 101.59375,
+          "height": 47.234378814697266,
+          "elevation": 0.23079419723261171,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 696.6999999880791,
+          "started": true,
+          "x": 422.7036937996775,
+          "width": 98.84375,
+          "height": 46.156253814697266,
+          "elevation": 0.15353574693329344,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 713.3999999880789,
+          "started": true,
+          "x": 423.2886238881127,
+          "width": 96.859375,
+          "height": 45.375,
+          "elevation": 0.09772209166706287,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 729.9999999880793,
+          "started": true,
+          "x": 423.5993589224458,
+          "width": 95.453125,
+          "height": 44.8125,
+          "elevation": 0.05831897986703244,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 746.6999999880791,
+          "started": true,
+          "x": 423.7203885659993,
+          "width": 94.5,
+          "height": 44.4375,
+          "elevation": 0.03199018565917399,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 763.3999999880789,
+          "started": true,
+          "x": 423.7232126374983,
+          "width": 93.890625,
+          "height": 44.203125,
+          "elevation": 0.015014729162012174,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 779.9999999880793,
+          "started": true,
+          "x": 423.6586861726385,
+          "width": 93.515625,
+          "height": 44.0625,
+          "elevation": 0.004775175131929437,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 796.6999999880791,
+          "started": true,
+          "x": 423.5478933887191,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 813.3999999880798,
+          "started": true,
+          "x": 423.39556489499034,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 829.9999999880783,
+          "started": true,
+          "x": 423.2813256142042,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 846.6999999880791,
+          "started": true,
+          "x": 423.1989199337142,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 863.3999999880798,
+          "started": true,
+          "x": 423.1410425778349,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 880.0999999880787,
+          "started": true,
+          "x": 423.1025959287571,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 896.6999999880791,
+          "started": true,
+          "x": 423.0787175616135,
+          "width": 93.328125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 913.2999999880794,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 929.9999999880783,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 946.6999999880791,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 963.2999999880794,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 979.9999999880783,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 996.6999999880791,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1013.2999999880794,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1029.9999999880783,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1046.699999988079,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1063.2999999880794,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1079.9999999880783,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1096.699999988079,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1113.2999999880794,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1129.9999999880783,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1146.699999988079,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1163.3999999880798,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1180.0999999880787,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1196.699999988079,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1213.2999999880794,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1229.9999999880783,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1246.699999988079,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1263.2999999880794,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1279.9999999880783,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1296.699999988079,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1313.3999999880798,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1329.9999999880783,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1346.699999988079,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1363.3999999880798,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1379.9999999880783,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1396.699999988079,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1413.2999999880794,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1429.9999999880783,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1446.699999988079,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1463.3999999880798,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1479.9999999880783,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1496.699999988079,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1513.2999999880794,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1529.9999999880783,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1546.699999988079,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1563.2999999880794,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1579.9999999880783,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1596.699999988079,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1613.2999999880794,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1629.9999999880783,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1646.699999988079,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1663.2999999880794,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1679.9999999880783,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1696.5999999880787,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1713.2999999880794,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1729.9999999880783,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1746.5999999880787,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1763.2999999880794,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1779.9999999880783,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        }
+      ],
+      "distinctPositions": 48,
+      "peakMs": 246.69999998807907,
+      "lastActiveMs": 896.6999999880791
+    },
+    {
+      "label": "delayed-navigation",
+      "frames": [
+        {
+          "t": 12.299999976157778,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 28.999999976158506,
+          "started": true,
+          "x": 418.28084439987754,
+          "width": 92.84375,
+          "height": 44.234375,
+          "elevation": 0.017298533036172903,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 45.699999976157414,
+          "started": true,
+          "x": 400.5500437395198,
+          "width": 90.984375,
+          "height": 45.15625,
+          "elevation": 0.08250989294910172,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 62.29999997615778,
+          "started": true,
+          "x": 375.9988583008827,
+          "width": 88.125,
+          "height": 46.468753814697266,
+          "elevation": 0.17589934796488693,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 78.9999999761585,
+          "started": true,
+          "x": 349.4181799578606,
+          "width": 84.65625,
+          "height": 47.953125,
+          "elevation": 0.28112271448194115,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 95.69999997615741,
+          "started": true,
+          "x": 323.399765881249,
+          "width": 80.875,
+          "height": 49.46875,
+          "elevation": 0.38886523079894975,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 112.29999997615778,
+          "started": true,
+          "x": 299.7784342013138,
+          "width": 77.09375,
+          "height": 50.92186737060547,
+          "elevation": 0.49168337068650003,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 128.9999999761585,
+          "started": true,
+          "x": 279.4725009874917,
+          "width": 73.56253051757812,
+          "height": 52.234375,
+          "elevation": 0.5850106261221812,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 145.59999997615887,
+          "started": true,
+          "x": 262.46968019317006,
+          "width": 70.4375,
+          "height": 53.390621185302734,
+          "elevation": 0.6679379447452749,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 162.29999997615778,
+          "started": true,
+          "x": 248.85471954008148,
+          "width": 67.8125,
+          "height": 54.390625,
+          "elevation": 0.7388126328614205,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 178.9999999761585,
+          "started": true,
+          "x": 238.14588602898982,
+          "width": 65.71875,
+          "height": 55.234378814697266,
+          "elevation": 0.7987266959006452,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 195.69999997615741,
+          "started": true,
+          "x": 230.0222946900668,
+          "width": 64.109375,
+          "height": 55.9375,
+          "elevation": 0.8480177126746418,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 212.39999997615814,
+          "started": true,
+          "x": 224.04671998807487,
+          "width": 62.953155517578125,
+          "height": 56.5,
+          "elevation": 0.8877951101638522,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 228.9999999761585,
+          "started": true,
+          "x": 219.79965745521432,
+          "width": 62.15625,
+          "height": 56.9375,
+          "elevation": 0.9193008706663442,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 245.59999997615887,
+          "started": true,
+          "x": 216.91697150942818,
+          "width": 61.671875,
+          "height": 57.28125,
+          "elevation": 0.9436618576177856,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 262.2999999761578,
+          "started": true,
+          "x": 215.04836206151245,
+          "width": 61.40625,
+          "height": 57.54686737060547,
+          "elevation": 0.9622609813835743,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 278.9999999761585,
+          "started": true,
+          "x": 213.92255773442915,
+          "width": 61.28125,
+          "height": 57.734378814697266,
+          "elevation": 0.9762356245498626,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 295.59999997615887,
+          "started": true,
+          "x": 213.3350660814118,
+          "width": 61.28125,
+          "height": 57.875,
+          "elevation": 0.9864134589912421,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 312.39999997615814,
+          "started": true,
+          "x": 213.11548960169495,
+          "width": 61.359375,
+          "height": 57.984371185302734,
+          "elevation": 0.9935786291424428,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 328.9999999761585,
+          "started": true,
+          "x": 213.13252538869307,
+          "width": 61.453125,
+          "height": 58.046875,
+          "elevation": 0.9985253302474582,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 345.6999999761574,
+          "started": true,
+          "x": 213.30520671748945,
+          "width": 61.546875,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 362.2999999761578,
+          "started": true,
+          "x": 213.5547588381733,
+          "width": 61.640625,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 378.9999999761585,
+          "started": true,
+          "x": 213.82274361585723,
+          "width": 61.734375,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 395.59999997615887,
+          "started": true,
+          "x": 214.08471571125355,
+          "width": 61.8125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 412.2999999761578,
+          "started": true,
+          "x": 214.3214813828022,
+          "width": 61.90625,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 428.9999999761585,
+          "started": true,
+          "x": 214.52784237292187,
+          "width": 61.96875,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 445.59999997615887,
+          "started": true,
+          "x": 214.69973656487244,
+          "width": 62.03125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 462.39999997615814,
+          "started": true,
+          "x": 214.8374234164158,
+          "width": 62.078125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 478.89999997615814,
+          "started": true,
+          "x": 214.94617066612534,
+          "width": 62.125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 495.6999999761574,
+          "started": true,
+          "x": 215.0270233062547,
+          "width": 62.15625,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 512.2999999761578,
+          "started": true,
+          "x": 215.08734146433795,
+          "width": 62.171875,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 528.9999999761585,
+          "started": true,
+          "x": 215.1293685863303,
+          "width": 62.1875,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 545.5999999761589,
+          "started": true,
+          "x": 215.15789713558763,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 562.3999999761581,
+          "started": true,
+          "x": 215.17590561446391,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 578.9999999761585,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 595.5999999761589,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 612.2999999761578,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 628.9999999761585,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 645.6999999761574,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 662.3999999761581,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 678.9999999761585,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 695.5999999761589,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 712.2999999761578,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 728.9999999761585,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 745.6999999761574,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 762.2999999761578,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 778.8999999761581,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 795.5999999761589,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 812.2999999761578,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 828.9999999761585,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 845.5999999761589,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 862.2999999761578,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 878.8999999761581,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 895.6999999761574,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 912.2999999761578,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 928.9999999761585,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 945.5999999761589,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 962.2999999761578,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 995.5999999761589,
+          "started": true,
+          "x": 215.1864434500805,
+          "width": 62.203125,
+          "height": 58.078125,
+          "elevation": 1,
+          "phase": "hold",
+          "same": true
+        },
+        {
+          "t": 1012.3999999761581,
+          "started": true,
+          "x": 215.98940289084067,
+          "width": 60.609375,
+          "height": 56.765625,
+          "elevation": 0.9069272838290877,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 1028.9999999761585,
+          "started": true,
+          "x": 217.2718231991613,
+          "width": 58.046875,
+          "height": 54.656253814697266,
+          "elevation": 0.7573067605617614,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 1045.5999999761589,
+          "started": true,
+          "x": 218.64536874789871,
+          "width": 55.296875,
+          "height": 52.390621185302734,
+          "elevation": 0.5968087993574508,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 1062.2999999761578,
+          "started": true,
+          "x": 219.91549424736547,
+          "width": 52.75,
+          "height": 50.296871185302734,
+          "elevation": 0.44824798852961845,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 1078.8999999761581,
+          "started": true,
+          "x": 220.99503462928914,
+          "width": 50.59375,
+          "height": 48.531253814697266,
+          "elevation": 0.32186994867320684,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 1095.5999999761589,
+          "started": true,
+          "x": 221.8465428793167,
+          "width": 48.875,
+          "height": 47.125003814697266,
+          "elevation": 0.2221003692932554,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 1112.2999999761578,
+          "started": true,
+          "x": 222.49331772078935,
+          "width": 47.578125,
+          "height": 46.046875,
+          "elevation": 0.14624726035007152,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 1128.9999999761585,
+          "started": true,
+          "x": 222.9602430336441,
+          "width": 46.640625,
+          "height": 45.281246185302734,
+          "elevation": 0.09142654368189619,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 1145.6999999761574,
+          "started": true,
+          "x": 223.28334821839582,
+          "width": 45.984375,
+          "height": 44.75,
+          "elevation": 0.053440810086168494,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 1162.2999999761578,
+          "started": true,
+          "x": 223.49721208679892,
+          "width": 45.5625,
+          "height": 44.390628814697266,
+          "elevation": 0.028255180643467496,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 1178.9999999761585,
+          "started": true,
+          "x": 223.63109934929506,
+          "width": 45.28125,
+          "height": 44.171875,
+          "elevation": 0.012451776694102829,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 1195.6999999761574,
+          "started": true,
+          "x": 223.7106214606878,
+          "width": 45.125,
+          "height": 44.031246185302734,
+          "elevation": 0.003033816544677676,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 1212.2999999761578,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1228.9999999761585,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1245.6999999761574,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1262.2999999761578,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1278.9999999761585,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1295.5999999761589,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1312.2999999761578,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1328.9999999761585,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1345.6999999761574,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1362.1999999761574,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1378.8999999761581,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1395.5999999761589,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1412.2999999761578,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1428.9999999761585,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1445.5999999761589,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1462.2999999761578,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1478.8999999761581,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1495.5999999761589,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1512.2999999761578,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1528.8999999761581,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1545.6999999761574,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1562.2999999761578,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1578.8999999761581,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1595.5999999761589,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1612.1999999761574,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1628.8999999761581,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1645.6999999761574,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1662.2999999761578,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1678.8999999761581,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1695.5999999761589,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1712.2999999761578,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1728.9999999761585,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1745.5999999761589,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1762.2999999761578,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1778.9999999761585,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        }
+      ],
+      "distinctPositions": 40,
+      "peakMs": 995.5999999761589,
+      "lastActiveMs": 1195.6999999761574
+    },
+    {
+      "label": "history",
+      "frames": [
+        {
+          "t": 11.099999964237213,
+          "started": true,
+          "x": 223.734375,
+          "width": 45.078125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 27.79999996423794,
+          "started": true,
+          "x": 227.086921099568,
+          "width": 46.140625,
+          "height": 44.171875,
+          "elevation": 0.01328439922632385,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 44.49999996423685,
+          "started": true,
+          "x": 242.22817438221628,
+          "width": 51.124969482421875,
+          "height": 45.046871185302734,
+          "elevation": 0.0747437355681051,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 61.09999996423721,
+          "started": true,
+          "x": 263.95212410337854,
+          "width": 58.718780517578125,
+          "height": 46.328121185302734,
+          "elevation": 0.16620551060067923,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 77.79999996423794,
+          "started": true,
+          "x": 287.72266510074377,
+          "width": 67.640625,
+          "height": 47.796875,
+          "elevation": 0.27076417606193626,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 94.49999996423685,
+          "started": true,
+          "x": 311.0613772924734,
+          "width": 77.078125,
+          "height": 49.328125,
+          "elevation": 0.37867169709419324,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 111.19999996423758,
+          "started": true,
+          "x": 332.2364462784445,
+          "width": 86.328125,
+          "height": 50.781253814697266,
+          "elevation": 0.48217406021272247,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 127.79999996423794,
+          "started": true,
+          "x": 350.48453557243977,
+          "width": 94.890625,
+          "height": 52.109371185302734,
+          "elevation": 0.5770050467238835,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 144.39999996423649,
+          "started": true,
+          "x": 365.50570665081364,
+          "width": 102.4375,
+          "height": 53.296875,
+          "elevation": 0.6604954356372169,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 161.0999999642372,
+          "started": true,
+          "x": 377.53168083020887,
+          "width": 108.890625,
+          "height": 54.3125,
+          "elevation": 0.7324816725901186,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 177.79999996423794,
+          "started": true,
+          "x": 386.9069258626698,
+          "width": 114.25,
+          "height": 55.171875,
+          "elevation": 0.7934622128979234,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 194.49999996423685,
+          "started": true,
+          "x": 393.937313287512,
+          "width": 118.546875,
+          "height": 55.875,
+          "elevation": 0.8437263101146493,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 211.19999996423758,
+          "started": true,
+          "x": 399.0312718121964,
+          "width": 121.875,
+          "height": 56.43750762939453,
+          "elevation": 0.8843624350577548,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 227.79999996423794,
+          "started": true,
+          "x": 398.03252440489393,
+          "width": 124.390625,
+          "height": 56.890625,
+          "elevation": 0.9166058419570198,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 244.39999996423649,
+          "started": true,
+          "x": 396.2024314102565,
+          "width": 126.234375,
+          "height": 57.250003814697266,
+          "elevation": 0.9415826647569768,
+          "phase": "travel",
+          "same": true
+        },
+        {
+          "t": 261.0999999642372,
+          "started": true,
+          "x": 396.3043786383807,
+          "width": 126.125,
+          "height": 56.96875,
+          "elevation": 0.9213803238650017,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 277.79999996423794,
+          "started": true,
+          "x": 399.97113982536143,
+          "width": 122.453125,
+          "height": 55.375,
+          "elevation": 0.8081541743210583,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 294.49999996423685,
+          "started": true,
+          "x": 405.118223938491,
+          "width": 117.3125,
+          "height": 53.265621185302734,
+          "elevation": 0.6587628599830226,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 311.0999999642372,
+          "started": true,
+          "x": 410.42567570744046,
+          "width": 112,
+          "height": 51.156246185302734,
+          "elevation": 0.5083316196603593,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 327.79999996423794,
+          "started": true,
+          "x": 415.1820322441919,
+          "width": 107.25,
+          "height": 49.281246185302734,
+          "elevation": 0.3753419007646707,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 344.3999999642365,
+          "started": true,
+          "x": 419.1611494000068,
+          "width": 103.265625,
+          "height": 47.71875762939453,
+          "elevation": 0.2651721104776302,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 361.0999999642372,
+          "started": true,
+          "x": 421.6088649819418,
+          "width": 100.15625,
+          "height": 46.53125,
+          "elevation": 0.17995063662486493,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 377.79999996423794,
+          "started": true,
+          "x": 422.4627134154966,
+          "width": 97.828125,
+          "height": 45.62499237060547,
+          "elevation": 0.1162738558937832,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 394.49999996423685,
+          "started": true,
+          "x": 422.99333573654945,
+          "width": 96.140625,
+          "height": 44.98438262939453,
+          "elevation": 0.07099739913716108,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 411.1999999642376,
+          "started": true,
+          "x": 423.2902283123793,
+          "width": 94.984375,
+          "height": 44.56250762939453,
+          "elevation": 0.04014173877742864,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 427.79999996423794,
+          "started": true,
+          "x": 423.42797029962884,
+          "width": 94.21875,
+          "height": 44.28125,
+          "elevation": 0.020057864359143612,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 444.49999996423685,
+          "started": true,
+          "x": 423.46450651464994,
+          "width": 93.734375,
+          "height": 44.09375,
+          "elevation": 0.0077368816702509694,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 461.0999999642372,
+          "started": true,
+          "x": 423.4425634208707,
+          "width": 93.4375,
+          "height": 43.999996185302734,
+          "elevation": 0.0006194737160531256,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 477.79999996423794,
+          "started": true,
+          "x": 423.3380680752192,
+          "width": 93.390625,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 494.49999996423685,
+          "started": true,
+          "x": 423.2498381514695,
+          "width": 93.375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 511.1999999642376,
+          "started": true,
+          "x": 423.18504783032336,
+          "width": 93.359375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 527.6999999642376,
+          "started": true,
+          "x": 423.1391863855725,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 544.4999999642368,
+          "started": true,
+          "x": 423.10843454710005,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 561.0999999642372,
+          "started": true,
+          "x": 423.08840934710213,
+          "width": 93.328125,
+          "height": 44,
+          "elevation": 0,
+          "phase": "settle",
+          "same": true
+        },
+        {
+          "t": 577.6999999642376,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 594.4999999642368,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 611.0999999642372,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 627.7999999642379,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 644.3999999642365,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 661.0999999642372,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 677.7999999642379,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 694.3999999642365,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 711.0999999642372,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 727.7999999642379,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 744.3999999642365,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 761.0999999642372,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 777.7999999642379,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 794.4999999642368,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 811.0999999642372,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 827.6999999642376,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 844.3999999642365,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 861.0999999642372,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 877.7999999642379,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 894.3999999642365,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 911.0999999642372,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 927.6999999642376,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 944.3999999642365,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 961.0999999642372,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 977.6999999642376,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 994.3999999642365,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1011.0999999642372,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1027.6999999642376,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1044.3999999642365,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1061.0999999642372,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1077.799999964238,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1094.3999999642365,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1111.0999999642372,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1127.6999999642376,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1144.3999999642365,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1161.0999999642372,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1177.799999964238,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1194.4999999642368,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1211.0999999642372,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1227.799999964238,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1244.4999999642368,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1261.0999999642372,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1277.799999964238,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1294.4999999642368,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1310.9999999642368,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1327.6999999642376,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1344.3999999642365,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1361.0999999642372,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1377.6999999642376,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1394.3999999642365,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1411.0999999642372,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1427.6999999642376,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1444.3999999642365,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1461.0999999642372,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1477.799999964238,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1494.4999999642368,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1511.0999999642372,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1527.6999999642376,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1544.3999999642365,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1560.9999999642368,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1577.799999964238,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1594.4999999642368,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1610.9999999642368,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1627.6999999642376,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1644.3999999642365,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1660.9999999642368,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1677.799999964238,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1694.4999999642368,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1710.9999999642368,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1727.799999964238,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1744.3999999642365,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1761.0999999642372,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1777.6999999642376,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        },
+        {
+          "t": 1794.3999999642365,
+          "started": true,
+          "x": 423.09375,
+          "width": 93.34375,
+          "height": 44,
+          "elevation": 0,
+          "phase": "rest",
+          "same": true
+        }
+      ],
+      "distinctPositions": 28,
+      "peakMs": 244.39999996423649,
+      "lastActiveMs": 561.0999999642372
+    }
+  ],
+  "checks": [
+    "Fresh default, reset/reload, saved 72 across navigation, locale, search passed",
+    " 1440 layout and keyboard/mobile nav",
+    " 390 layout and keyboard/mobile nav",
+    "/zh-cn 1440 layout and keyboard/mobile nav",
+    "/zh-cn 390 layout and keyboard/mobile nav",
+    "/zh-hk 1440 layout and keyboard/mobile nav",
+    "/zh-hk 390 layout and keyboard/mobile nav",
+    "Reduced motion immediate rest",
+    "No JavaScript semantic routing and SSR default"
+  ],
+  "slowdown": {
+    "beforePeak": 196.4000000357628,
+    "afterPeak": 246.19999999999982,
+    "beforeLast": 463.1000000357626,
+    "afterLast": 562.8999999999996
+  }
+}

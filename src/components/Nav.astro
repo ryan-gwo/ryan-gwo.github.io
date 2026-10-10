@@ -21,51 +21,75 @@ const navItems = [
 const base = localizedRoute("home", locale);
 const isActive = (route: "research" | "cv" | "writings" | "interests" | "resources") => {
   const path = localizedRoute(route, locale);
-  return currentPath === path || currentPath.startsWith(path);
+  return currentPath === path || currentPath.startsWith(path) || (route === "writings" && currentPath.startsWith(path.replace("/writings/", "/writing/")));
 };
+const appearance = {
+  en: { settings: "Language and appearance", title: "Glass appearance", clear: "Clear", tinted: "Tinted", reset: "Use default", note: "Your accessibility settings take priority." },
+  "zh-cn": { settings: "语言与外观", title: "玻璃外观", clear: "通透", tinted: "浓色", reset: "使用默认值", note: "优先遵循你的辅助功能设置。" },
+  "zh-hk": { settings: "語言與外觀", title: "玻璃外觀", clear: "通透", tinted: "濃色", reset: "使用預設值", note: "優先遵循你的輔助使用設定。" },
+}[locale];
 ---
 
-<header class="site-nav">
+<header class="site-nav" data-locale={locale} data-liquid-glass transition:persist="nav-shell">
+  <span class="nav-material" aria-hidden="true"></span>
+  <span class="nav-rim" aria-hidden="true"></span>
   <div class="nav-inner">
-    <a class="brand" href={base} aria-label={text.home}>Yuze Guo</a>
-
-    <nav class="nav-links" aria-label={text.menu}>
-      {navItems.map((item) => (
-        <a class:list={{ active: isActive(item.route) }} aria-current={isActive(item.route) ? "page" : undefined} href={localizedRoute(item.route, locale)}>
-          {item.label}
-        </a>
-      ))}
-    </nav>
-
+    <div class="nav-segments">
+      <span class="nav-selection" aria-hidden="true"></span>
+      <span class="nav-neutral-layer" aria-hidden="true" inert></span>
+      <span class="nav-accent-layer" aria-hidden="true" inert></span>
+      <a data-route="home" class:list={{ brand: true, "home-active": currentPath === base }} href={base} aria-current={currentPath === base ? "page" : undefined} aria-label={text.home}>Yuze Guo</a>
+      <nav class="nav-links" aria-label={text.menu}>
+        {navItems.map((item) => (
+          <a class:list={{ active: isActive(item.route), "nav-segment": true }} data-route={item.route} aria-current={isActive(item.route) ? "page" : undefined} href={localizedRoute(item.route, locale)}>
+            {item.label}
+          </a>
+        ))}
+      </nav>
+    </div>
     <div class="nav-actions">
       <button class="nav-icon-button" type="button" data-search-open aria-haspopup="dialog" aria-controls="site-search-overlay" aria-label={text.search} title={text.search}>
         <Icon name="search" />
       </button>
       <details class="nav-language">
-        <summary aria-label={text.language} title={text.language}><span aria-hidden="true">{localeShortLabels[locale]}</span></summary>
-        <div class="nav-language-panel">
-          {localeEntries.map((entry) => <a aria-current={entry.locale === locale ? "true" : undefined} href={entry.href} lang={entry.locale}>{entry.label}</a>)}
+        <summary aria-label={appearance.settings} title={appearance.settings} aria-controls="nav-preferences"><span aria-hidden="true">{localeShortLabels[locale]}</span></summary>
+        <div class="nav-language-panel nav-popover" id="nav-preferences">
+          <p class="nav-panel-label">{text.language}</p>
+          <div class="nav-language-options">
+            {localeEntries.map((entry) => <a aria-current={entry.locale === locale ? "true" : undefined} href={new URL(entry.href).pathname} lang={entry.locale}>{entry.label}<span aria-hidden="true">{entry.locale === locale ? "✓" : ""}</span></a>)}
+          </div>
+          <div class="nav-appearance" hidden>
+            <label for="nav-glass-appearance">{appearance.title}</label>
+            <input id="nav-glass-appearance" data-glass-appearance type="range" min="0" max="100" step="1" value="50" aria-describedby="nav-glass-note" />
+            <div class="nav-appearance-scale"><span>{appearance.clear}</span><span>{appearance.tinted}</span></div>
+            <button type="button" data-glass-reset>{appearance.reset}</button>
+            <p class="nav-accessibility-note" id="nav-glass-note">{appearance.note}</p>
+          </div>
         </div>
       </details>
     </div>
-
     <div class="mobile-nav-actions">
       <button class="nav-icon-button" type="button" data-search-open aria-haspopup="dialog" aria-controls="site-search-overlay" aria-label={text.search} title={text.search}>
         <Icon name="search" />
       </button>
       <details class="mobile-menu">
-        <summary class="mobile-menu-toggle" aria-label={text.menu} aria-expanded="false"><span class="mobile-menu-icon" aria-hidden="true"></span></summary>
-        <div class="mobile-menu-panel">
+        <summary class="mobile-menu-toggle" aria-label={text.menu} aria-controls="mobile-navigation"><span class="mobile-menu-icon" aria-hidden="true"></span></summary>
+        <div class="mobile-menu-panel nav-popover" id="mobile-navigation">
           <nav class="mobile-menu-links" aria-label={text.menu}>
             {navItems.map((item) => (
-              <a class:list={{ active: isActive(item.route) }} aria-current={isActive(item.route) ? "page" : undefined} href={localizedRoute(item.route, locale)}>
-                {item.label}
-              </a>
+              <a data-route={item.route} class:list={{ active: isActive(item.route) }} aria-current={isActive(item.route) ? "page" : undefined} href={localizedRoute(item.route, locale)}>{item.label}</a>
             ))}
           </nav>
           <div class="mobile-menu-langs" aria-label={text.language}>
             <p>{text.language}</p>
-            {localeEntries.map((entry) => <a class:list={{ active: entry.locale === locale }} aria-current={entry.locale === locale ? "true" : undefined} href={entry.href} lang={entry.locale}>{entry.label}</a>)}
+            {localeEntries.map((entry) => <a class:list={{ active: entry.locale === locale }} aria-current={entry.locale === locale ? "true" : undefined} href={new URL(entry.href).pathname} lang={entry.locale}>{entry.label}</a>)}
+          </div>
+          <div class="nav-appearance" hidden>
+            <label for="mobile-glass-appearance">{appearance.title}</label>
+            <input id="mobile-glass-appearance" data-glass-appearance type="range" min="0" max="100" step="1" value="50" aria-describedby="mobile-glass-note" />
+            <div class="nav-appearance-scale"><span>{appearance.clear}</span><span>{appearance.tinted}</span></div>
+            <button type="button" data-glass-reset>{appearance.reset}</button>
+            <p class="nav-accessibility-note" id="mobile-glass-note">{appearance.note}</p>
           </div>
         </div>
       </details>
@@ -73,36 +97,9 @@ const isActive = (route: "research" | "cv" | "writings" | "interests" | "resourc
   </div>
 </header>
 
-<script is:inline>
-  (() => {
-    const menu = document.querySelector(".mobile-menu");
-    const summary = menu?.querySelector(".mobile-menu-toggle");
-    if (!menu || !summary) return;
-
-    const close = () => {
-      menu.open = false;
-      document.body.classList.remove("mobile-menu-open");
-      summary.setAttribute("aria-expanded", "false");
-    };
-
-    summary.addEventListener("click", (event) => {
-      event.preventDefault();
-      menu.open = !menu.open;
-      document.body.classList.toggle("mobile-menu-open", menu.open);
-      summary.setAttribute("aria-expanded", String(menu.open));
-    });
-    menu.querySelectorAll("a").forEach((link) => link.addEventListener("click", close));
-    window.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") close();
-    });
-
-    const languageMenu = document.querySelector(".nav-language");
-    languageMenu?.addEventListener("toggle", () => {
-      if (languageMenu.open) {
-        document.addEventListener("click", (event) => {
-          if (!languageMenu.contains(event.target)) languageMenu.open = false;
-        }, { once: true });
-      }
-    });
-  })();
+<script>
+  import { mountNavGlass } from "../scripts/nav-glass";
+  // SSR already supplies the final geometry and recessed selection. Start optics
+  // after the first paint so enhancement cannot force the initial document layout.
+  requestAnimationFrame(() => setTimeout(mountNavGlass, 0));
 </script>

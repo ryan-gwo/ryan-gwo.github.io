@@ -1,0 +1,342 @@
+/* Navigation is the functional glass layer. Page content keeps its own materials.
+   These are tuned web values, not undocumented Apple compositor constants. */
+:root {
+  --nav-height: 58px;
+  --nav-top: calc(14px + env(safe-area-inset-top, 0px));
+  --nav-clearance: calc(var(--nav-top) + var(--nav-height) + 24px);
+  --glass-tint: .5;
+  --glass-spring: cubic-bezier(.2, .9, .25, 1);
+}
+@supports (animation-timing-function: linear(0, 1)) {
+  :root { --glass-spring: linear(0, .08 4%, .3 12%, .6 23%, .82 35%, .95 49%, 1.012 66%, 1.006 82%, 1); }
+}
+
+/* The home photograph flows behind the floating navigation. */
+/* Clearance belongs inside the first painted section, never above main. */
+main > :is(.page-hero, .research-hero, .article-page, .cv-document-shell):first-child {
+  padding-top: max(var(--space-hero), var(--nav-clearance));
+}
+main > .hero-scene .hero-scene__content { padding-top: var(--nav-clearance); }
+@media (max-width: 759px) {
+  main > :is(.page-hero, .research-hero, .article-page, .cv-document-shell):first-child {
+    padding-top: var(--nav-clearance);
+  }
+}
+main > .hero-scene { min-height: 82svh; }
+html { scroll-padding-top: var(--nav-clearance); }
+
+.site-nav[data-liquid-glass] {
+  --glass-ink: #252528;
+  --glass-accent: var(--blue);
+  --glass-rgb: 255 255 255;
+  --glass-fill: calc(.04 + var(--glass-tint) * .26);
+  --glass-blur: calc(var(--glass-tint) * var(--glass-tint) * 18px);
+  --glass-highlight: rgb(255 255 255 / .52);
+  --glass-lowlight: rgb(30 30 35 / .14);
+  --glass-well: rgb(35 38 46 / .075);
+  --glass-hover: rgb(25 30 40 / .06);
+  --glass-shadow: 0 2px 4px rgb(0 0 0 / .025), 0 8px 20px rgb(0 0 0 / .045);
+  position: fixed;
+  z-index: 1000;
+  inset: var(--nav-top) 16px auto;
+  width: max-content;
+  max-width: calc(100% - 32px);
+  height: var(--nav-height);
+  margin-inline: auto;
+  padding: 6px;
+  border: 0;
+  border-radius: 29px;
+  color: var(--glass-ink);
+  background: transparent;
+  box-shadow: var(--glass-shadow);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", var(--font-sans);
+}
+.nav-material, .nav-rim {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.nav-material {
+  /* An opaque, usable baseline also covers engines without backdrop-filter. */
+  background: rgb(var(--glass-rgb));
+}
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .nav-material {
+    background: rgb(var(--glass-rgb) / var(--glass-fill));
+    /* Bounded light fallback: white remains white, rather than clipping highlights. */
+    -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.08) contrast(.28) brightness(1.5625);
+    backdrop-filter: blur(var(--glass-blur)) saturate(1.08) contrast(.28) brightness(1.5625);
+  }
+  .site-nav[data-refraction="svg"] .nav-material { backdrop-filter: blur(var(--glass-blur)) var(--glass-refraction); }
+  .site-nav[data-refraction="mirror"] .nav-material { backdrop-filter: none; -webkit-backdrop-filter: none; }
+}
+/* Safari filters a clipped copy of the source, never a page-sized filter surface.
+   This sibling stays outside .site-nav so navigation selectors cannot style it. */
+.nav-backdrop-mirror {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  overflow: clip;
+  contain: layout paint;
+  pointer-events: none;
+  user-select: none;
+}
+.nav-backdrop-mirror[data-ready] { display: block; }
+.nav-mirror-filter, .nav-mirror-crop, .nav-mirror-source { position: absolute; }
+.nav-mirror-crop { inset: 0; overflow: clip; contain: paint; }
+.nav-mirror-source { margin: 0; }
+.nav-backdrop-mirror *, .nav-backdrop-mirror *::before, .nav-backdrop-mirror *::after {
+  animation: none !important;
+  transition: none !important;
+  caret-color: transparent !important;
+}
+.nav-rim {
+  border: .5px solid rgb(30 30 35 / .14);
+  box-shadow: inset 0 1px .5px var(--glass-highlight), inset 0 -1px .5px var(--glass-lowlight), inset 1px 0 .5px rgb(255 255 255 / .22), inset -1px 0 .5px rgb(255 255 255 / .18);
+  background: radial-gradient(ellipse at var(--glass-light-x, 28%) 0%, rgb(255 255 255 / .10), transparent 65%);
+}
+.site-nav .nav-inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: max-content;
+  max-width: 100%;
+  height: 46px;
+  gap: 8px;
+  margin: 0;
+}
+.site-nav .nav-segments,
+.site-nav .nav-links,
+.site-nav .nav-actions {
+  display: flex;
+  position: relative;
+  align-items: center;
+  flex: 0 0 auto;
+  gap: 0;
+  margin: 0;
+}
+.site-nav .nav-actions { padding-left: 6px; }
+.site-nav .nav-actions::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  height: 18px;
+  width: 1px;
+  background: currentColor;
+  opacity: .15;
+}
+.site-nav :is(.brand, .nav-segment, .nav-icon-button, .mobile-menu-toggle),
+.site-nav .nav-language summary {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  min-width: 44px;
+  height: 44px;
+  padding: 0 13px;
+  border: 0;
+  border-radius: 22px;
+  color: var(--glass-ink);
+  background: transparent;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -.015em;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: background-color 160ms ease, scale 180ms var(--glass-spring);
+}
+.site-nav .brand { padding-inline: 16px; font-family: var(--font-serif); font-size: 23px; font-weight: 500; }
+.site-nav :is(.nav-icon-button, .nav-language summary, .mobile-menu-toggle) { width: 44px; padding: 0; }
+.site-nav .nav-language summary { font-size: 12px; font-weight: 600; list-style: none; }
+.site-nav .nav-icon-button svg { width: 18px; height: 18px; color: inherit; }
+.site-nav :is(.nav-segment, .brand)[aria-current="page"] { color: var(--glass-accent); background: var(--glass-well); box-shadow: inset 0 .5px .5px rgb(0 0 0 / .025); }
+.site-nav[data-selection-ready] .nav-segments :is(.brand, .nav-segment) { color: transparent; background: transparent; box-shadow: none; }
+.nav-selection {
+  display: none;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--selection-width);
+  height: var(--selection-height);
+  transform: translate(var(--selection-x), var(--selection-y));
+  border-radius: var(--selection-radius);
+  pointer-events: none;
+  background: rgb(35 38 46 / calc(.075 * (1 - var(--selection-elevation))));
+  box-shadow: inset 0 .5px .5px rgb(0 0 0 / calc(.025 * (1 - var(--selection-elevation))));
+}
+/* A temporary raised lens; its resting state has only inward shading. */
+.nav-selection::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  opacity: var(--selection-elevation);
+  background: linear-gradient(155deg, rgb(255 255 255 / .26), rgb(255 255 255 / .03) 46%, rgb(255 255 255 / .12));
+  backdrop-filter: var(--selection-refraction, none);
+  box-shadow: inset 0 1px .65px rgb(255 255 255 / .95), inset 0 -1px .65px rgb(0 0 0 / .18), inset 2px 0 1px rgb(95 201 255 / .18), inset -2px 0 1px rgb(232 181 76 / .18), inset 0 5px 8px rgb(0 0 0 / .055), 0 4px 7px rgb(0 0 0 / .12);
+}
+.nav-accent-layer, .nav-neutral-layer {
+  display: none;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  user-select: none;
+}
+.nav-refracted-labels { position: absolute; inset: 0; }
+.nav-accent-label { position: absolute; display: flex; align-items: center; justify-content: center; white-space: nowrap; color: var(--glass-accent); }
+.nav-neutral-layer .nav-accent-label { color: var(--glass-ink); }
+.site-nav[data-selection-ready] :is(.nav-selection, .nav-accent-layer, .nav-neutral-layer) { display: block; }
+@media (hover: hover) and (pointer: fine) {
+  .site-nav :is(a, button, summary):hover { background-color: var(--glass-hover); color: var(--glass-ink); }
+  .site-nav:not([data-selection-ready]) .nav-segments [aria-current="page"]:hover { color: var(--glass-accent); }
+}
+.site-nav :is(.nav-segment, .brand, .nav-icon-button, summary):active { scale: .965; transition-duration: 90ms; }
+/* Keep the real glyphs aligned with their clipped accent copies when pressed. */
+.site-nav .nav-segments :is(.nav-segment, .brand):active { scale: 1; background-color: var(--glass-hover); }
+.site-nav :is(a, button, summary, input):focus-visible { outline: 2px solid var(--glass-accent); outline-offset: -3px; }
+.site-nav .mobile-nav-actions { display: none; }
+
+/* Popovers carry their own regular material, without nesting glass on glass. */
+.site-nav .nav-popover {
+  --glass-ink: #252528;
+  --glass-accent: var(--blue);
+  --glass-hover: rgb(20 25 35 / .055);
+  position: absolute;
+  color: var(--glass-ink);
+  background: rgb(249 249 251 / .97);
+  border: 1px solid rgb(255 255 255 / .8);
+  border-radius: 24px;
+  box-shadow: 0 0 0 .5px rgb(0 0 0 / .13), 0 12px 36px rgb(0 0 0 / .18), inset 0 1px 0 white;
+  -webkit-backdrop-filter: blur(24px) saturate(1.25);
+  backdrop-filter: blur(24px) saturate(1.25);
+  transform-origin: calc(100% - 26px) -12px;
+  z-index: 2;
+}
+.site-nav details:not([open]) > .nav-popover { display: none; }
+.site-nav .nav-language-panel {
+  top: 58px;
+  right: -6px;
+  width: 254px;
+  max-height: calc(100dvh - 96px - env(safe-area-inset-top, 0px));
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 10px;
+  display: grid;
+  gap: 8px;
+}
+.nav-panel-label { padding: 5px 12px 0; font-size: 12px; font-weight: 600; color: #626267; }
+.nav-language-options { display: grid; }
+.site-nav .nav-language-panel a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 14px;
+  color: var(--glass-ink);
+  font-size: 14px;
+}
+.site-nav .nav-language-panel a[aria-current="true"] { color: var(--glass-accent); background: rgb(0 85 180 / .065); }
+.nav-appearance[hidden] { display: none; }
+.nav-appearance { padding: 14px 12px 2px; border-top: 1px solid rgb(0 0 0 / .10); }
+.nav-appearance label { display: block; font-size: 13px; font-weight: 600; }
+.nav-appearance input[type="range"] { display: block; width: 100%; height: 44px; margin: 0; accent-color: var(--glass-accent); cursor: pointer; }
+.nav-appearance-scale { display: flex; justify-content: space-between; margin-top: -4px; color: #626267; font-size: 12px; }
+.nav-appearance button { min-height: 44px; margin: 6px 0 0 -8px; padding: 0 8px; border: 0; border-radius: 10px; background: transparent; color: var(--glass-accent); font-size: 12px; cursor: pointer; }
+.nav-accessibility-note { display: none; padding-bottom: 8px; color: #626267; font-size: 12px; line-height: 1.5; }
+.site-nav .mobile-menu-icon { position: relative; width: 18px; height: 0; background: transparent; }
+.site-nav .mobile-menu-icon::before, .site-nav .mobile-menu-icon::after { position: absolute; width: 18px; height: 1.5px; border-radius: 1px; transition: transform 260ms var(--glass-spring); }
+.site-nav .mobile-menu-icon::before { transform: translateY(-3px); }
+.site-nav .mobile-menu-icon::after { transform: translateY(3px); }
+.site-nav .mobile-menu[open] .mobile-menu-icon::before { transform: rotate(45deg); }
+.site-nav .mobile-menu[open] .mobile-menu-icon::after { transform: rotate(-45deg); }
+.site-nav .mobile-menu-panel {
+  inset: 66px auto auto 50%;
+  translate: -50% 0;
+  width: min(354px, calc(100vw - 32px));
+  max-height: calc(100dvh - 108px - env(safe-area-inset-top, 0px));
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 12px;
+  display: grid;
+  gap: 12px;
+}
+.site-nav .mobile-menu-links { gap: 2px; }
+.site-nav .mobile-menu-links a {
+  display: flex;
+  align-items: center;
+  min-height: 46px;
+  padding: 10px 14px;
+  border-radius: 16px;
+  color: var(--glass-ink);
+  font: 500 18px/1.35 -apple-system, BlinkMacSystemFont, var(--font-sans);
+}
+.site-nav .mobile-menu-links a[aria-current="page"] { color: var(--glass-accent); background: rgb(0 85 180 / .065); }
+.site-nav .mobile-menu-langs { padding: 14px 12px 0; gap: 2px 12px; border-color: rgb(0 0 0 / .10); }
+.site-nav .mobile-menu-langs p { color: #626267; font-size: 12px; text-transform: none; }
+.site-nav .mobile-menu-langs a { display: inline-flex; align-items: center; min-height: 44px; border-radius: 8px; color: var(--glass-ink); font-size: 13px; }
+.site-nav .mobile-menu-langs a[aria-current="true"] { color: var(--glass-accent); text-decoration: underline; text-underline-offset: 5px; }
+
+@media (max-width: 759px) {
+  .site-nav[data-liquid-glass] { inset-inline: 12px; max-width: calc(100% - 24px); }
+  .site-nav .nav-links, .site-nav .nav-actions { display: none; }
+  .site-nav .mobile-nav-actions { display: flex; margin-left: 20px; gap: 0; }
+}
+/* Font zoom / longer translations can require the compact navigation too. */
+.site-nav[data-compact="true"] .nav-links, .site-nav[data-compact="true"] .nav-actions { display: none; }
+.site-nav[data-compact="true"] .mobile-nav-actions { display: flex; margin-left: 20px; gap: 0; }
+
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  .nav-backdrop-mirror { display: none !important; }
+  .site-nav[data-liquid-glass] { --glass-fill: 1; }
+  .site-nav .nav-material, .site-nav .nav-popover { background: rgb(var(--glass-rgb)); backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+  .site-nav .nav-popover { background: #f9f9fb; }
+  .site-nav .nav-rim { background: none; border-color: var(--glass-ink); box-shadow: none; opacity: .6; }
+  .site-nav .nav-accessibility-note { display: block; }
+  .site-nav .nav-selection { border: 1px solid currentColor; }
+  .site-nav .nav-selection::after { backdrop-filter: none; -webkit-backdrop-filter: none; }
+}
+@media (forced-colors: active) {
+  .nav-backdrop-mirror { display: none !important; }
+  .site-nav[data-liquid-glass], .site-nav .nav-popover { --glass-ink: CanvasText; --glass-accent: LinkText; color: CanvasText; background: Canvas; border: 1px solid CanvasText; box-shadow: none; }
+  .site-nav .nav-material, .site-nav .nav-rim { display: none; }
+  .site-nav .nav-popover { backdrop-filter: none; -webkit-backdrop-filter: none; }
+  .site-nav .nav-selection { border: 2px solid Highlight; }
+  .site-nav .nav-selection::after,
+  .site-nav[data-selection-ready] :is(.nav-accent-layer, .nav-neutral-layer) { display: none; }
+  .site-nav[data-selection-ready] .nav-segments :is(.brand, .nav-segment) { color: CanvasText; }
+  .site-nav [aria-current] { text-decoration: underline; }
+  .site-nav .nav-accessibility-note { display: block; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-nav *, .site-nav *::before, .site-nav *::after { animation: none !important; transition: none !important; }
+  .site-nav :is(a, button, summary):active { scale: 1; }
+}
+/* Persist the navigation; avoid a crossfade between two optical backgrounds. */
+::view-transition-old(root) { display: none; }
+::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+@media print { .site-nav[data-liquid-glass] { display: none; }
+  .nav-backdrop-mirror { display: none !important; }
+  main > :is(.page-hero, .research-hero, .article-page, .cv-document-shell):first-child { padding-top: 0; }
+}
+
+/* Navigation foundation, formerly shared with the removed full-width header. */
+.site-nav .nav-language { position: relative; }
+.site-nav summary { cursor: pointer; list-style: none; }
+.site-nav summary::-webkit-details-marker { display: none; }
+.site-nav a { text-decoration: none; }
+.site-nav button { cursor: pointer; }
+.site-nav .mobile-nav-actions { align-items: center; }
+.site-nav .mobile-menu-toggle { position: relative; }
+.site-nav .mobile-menu-icon::before, .site-nav .mobile-menu-icon::after { content: ""; display: block; background: currentColor; }
+.site-nav .mobile-menu-links { display: grid; }
+.site-nav .mobile-menu-langs { display: flex; flex-wrap: wrap; border-top: 1px solid rgb(0 0 0 / .10); }
+.site-nav .mobile-menu-langs p { flex-basis: 100%; }
+/* Reserve the constant brand's width so its font swap cannot shift every tab. */
+.site-nav .brand { width: 6em; }

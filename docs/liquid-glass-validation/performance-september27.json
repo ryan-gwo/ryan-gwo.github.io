@@ -1,0 +1,1825 @@
+[
+  {
+    "port": 4321,
+    "mirror": false,
+    "route": "/",
+    "initial": {
+      "mode": "svg",
+      "mounted": "true",
+      "measures": [
+        {
+          "name": "navigation:init",
+          "ms": 17.5
+        }
+      ],
+      "long": [
+        {
+          "start": 391.60000002384186,
+          "duration": 52
+        }
+      ],
+      "raf": [
+        {
+          "name": "",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 2.699999988079071
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1.5999999642372131
+        }
+      ]
+    },
+    "navigation": {
+      "mode": "svg",
+      "mounted": "true",
+      "measures": [
+        {
+          "name": "navigation:init",
+          "ms": 17.5
+        }
+      ],
+      "long": [
+        {
+          "start": 391.60000002384186,
+          "duration": 52
+        },
+        {
+          "start": 1452.5,
+          "duration": 58
+        }
+      ],
+      "raf": [
+        {
+          "name": "",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 2.699999988079071
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1.5999999642372131
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 0
+        },
+        {
+          "name": "tick",
+          "phase": "rest",
+          "ms": 1.4000000357627869
+        },
+        {
+          "name": "tick",
+          "phase": "travel",
+          "ms": 0.699999988079071
+        },
+        {
+          "name": "tick",
+          "phase": "travel",
+          "ms": 0.800000011920929
+        },
+        {
+          "name": "tick",
+          "phase": "travel",
+          "ms": 0.800000011920929
+        },
+        {
+          "name": "",
+          "phase": "travel",
+          "ms": 2.599999964237213
+        },
+        {
+          "name": "tick",
+          "phase": "travel",
+          "ms": 1.100000023841858
+        },
+        {
+          "name": "tick",
+          "phase": "travel",
+          "ms": 0.5
+        },
+        {
+          "name": "tick",
+          "phase": "travel",
+          "ms": 0.5
+        },
+        {
+          "name": "tick",
+          "phase": "travel",
+          "ms": 0.5999999642372131
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.5
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.7999999523162842
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.30000001192092896
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 3.300000011920929
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.09999996423721313
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.19999998807907104
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.19999998807907104
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.19999998807907104
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.19999998807907104
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.5
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.19999998807907104
+        }
+      ]
+    }
+  },
+  {
+    "port": 4321,
+    "mirror": false,
+    "route": "/writing/metric/",
+    "initial": {
+      "mode": "svg",
+      "mounted": "true",
+      "measures": [
+        {
+          "name": "navigation:init",
+          "ms": 22.399999976158142
+        }
+      ],
+      "long": [],
+      "raf": [
+        {
+          "name": "",
+          "ms": 0
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1.899999976158142
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 2.800000011920929
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1.399999976158142
+        }
+      ]
+    },
+    "navigation": {
+      "mode": "svg",
+      "mounted": "true",
+      "measures": [
+        {
+          "name": "navigation:init",
+          "ms": 22.399999976158142
+        }
+      ],
+      "long": [
+        {
+          "start": 1188.2000000476837,
+          "duration": 84
+        }
+      ],
+      "raf": [
+        {
+          "name": "",
+          "ms": 0
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1.899999976158142
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 2.800000011920929
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1.399999976158142
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 0
+        },
+        {
+          "name": "tick",
+          "phase": "rest",
+          "ms": 1.699999988079071
+        },
+        {
+          "name": "tick",
+          "phase": "travel",
+          "ms": 0.7999999523162842
+        },
+        {
+          "name": "tick",
+          "phase": "travel",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "tick",
+          "phase": "travel",
+          "ms": 0.19999998807907104
+        },
+        {
+          "name": "",
+          "phase": "travel",
+          "ms": 3.800000011920929
+        },
+        {
+          "name": "tick",
+          "phase": "travel",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.800000011920929
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.09999996423721313
+        },
+        {
+          "name": "",
+          "phase": "settle",
+          "ms": 4.200000047683716
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.5
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.7999999523162842
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.40000003576278687
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.5
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.5
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.6000000238418579
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.19999998807907104
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.09999996423721313
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.9000000357627869
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.09999996423721313
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 1
+        }
+      ]
+    }
+  },
+  {
+    "port": 4321,
+    "mirror": true,
+    "route": "/",
+    "initial": {
+      "mode": "mirror",
+      "mounted": "true",
+      "measures": [
+        {
+          "name": "navigation:init",
+          "ms": 18.5
+        },
+        {
+          "name": "navigation:mirror-refresh",
+          "ms": 26.100000023841858
+        }
+      ],
+      "long": [
+        {
+          "start": 433,
+          "duration": 65
+        }
+      ],
+      "raf": [
+        {
+          "name": "",
+          "ms": 0
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 9.699999988079071
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 2.100000023841858
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 0.8999999761581421
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 6.5
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 0.09999996423721313
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 5.300000011920929
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1.5999999642372131
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 0.3999999761581421
+        }
+      ]
+    },
+    "navigation": {
+      "mode": "mirror",
+      "mounted": "true",
+      "measures": [
+        {
+          "name": "navigation:init",
+          "ms": 18.5
+        },
+        {
+          "name": "navigation:mirror-refresh",
+          "ms": 19.899999976158142
+        }
+      ],
+      "long": [
+        {
+          "start": 433,
+          "duration": 65
+        },
+        {
+          "start": 1401.8999999761581,
+          "duration": 82
+        }
+      ],
+      "raf": [
+        {
+          "name": "",
+          "ms": 0
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 9.699999988079071
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 2.100000023841858
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 0.8999999761581421
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 6.5
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 0.09999996423721313
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 5.300000011920929
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1.5999999642372131
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 0.3999999761581421
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 0.19999998807907104
+        },
+        {
+          "name": "tick",
+          "phase": "rest",
+          "ms": 1.4000000357627869
+        },
+        {
+          "name": "tick",
+          "phase": "travel",
+          "ms": 0.8999999761581421
+        },
+        {
+          "name": "tick",
+          "phase": "travel",
+          "ms": 0.9000000357627869
+        },
+        {
+          "name": "tick",
+          "phase": "travel",
+          "ms": 0.7999999523162842
+        },
+        {
+          "name": "",
+          "phase": "travel",
+          "ms": 6
+        },
+        {
+          "name": "",
+          "phase": "travel",
+          "ms": 0.800000011920929
+        },
+        {
+          "name": "tick",
+          "phase": "travel",
+          "ms": 0.8999999761581421
+        },
+        {
+          "name": "",
+          "phase": "travel",
+          "ms": 2.199999988079071
+        },
+        {
+          "name": "tick",
+          "phase": "travel",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "",
+          "phase": "settle",
+          "ms": 6.099999964237213
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.6000000238418579
+        },
+        {
+          "name": "",
+          "phase": "settle",
+          "ms": 1.399999976158142
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.5999999642372131
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.5999999642372131
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.5
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.3999999761581421
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.19999998807907104
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.40000003576278687
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.09999996423721313
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.8999999761581421
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.699999988079071
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.5
+        }
+      ]
+    }
+  },
+  {
+    "port": 4321,
+    "mirror": true,
+    "route": "/writing/metric/",
+    "initial": {
+      "mode": "mirror",
+      "mounted": "true",
+      "measures": [
+        {
+          "name": "navigation:init",
+          "ms": 20.69999998807907
+        },
+        {
+          "name": "navigation:mirror-refresh",
+          "ms": 39.80000001192093
+        }
+      ],
+      "long": [
+        {
+          "start": 463.69999998807907,
+          "duration": 56
+        }
+      ],
+      "raf": [
+        {
+          "name": "",
+          "ms": 0
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 11.800000011920929
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1.199999988079071
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1.100000023841858
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1.100000023841858
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 9.600000023841858
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 0.09999996423721313
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 2.900000035762787
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1.5999999642372131
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 10
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 0
+        }
+      ]
+    },
+    "navigation": {
+      "mode": "mirror",
+      "mounted": "true",
+      "measures": [
+        {
+          "name": "navigation:init",
+          "ms": 20.69999998807907
+        },
+        {
+          "name": "navigation:mirror-refresh",
+          "ms": 24
+        }
+      ],
+      "long": [
+        {
+          "start": 463.69999998807907,
+          "duration": 56
+        },
+        {
+          "start": 1242.199999988079,
+          "duration": 120
+        }
+      ],
+      "raf": [
+        {
+          "name": "",
+          "ms": 0
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 11.800000011920929
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1.199999988079071
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1.100000023841858
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1.100000023841858
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 9.600000023841858
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 0.09999996423721313
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 2.900000035762787
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1.5999999642372131
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 10
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 0
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 0.09999996423721313
+        },
+        {
+          "name": "tick",
+          "phase": "rest",
+          "ms": 1.100000023841858
+        },
+        {
+          "name": "tick",
+          "phase": "travel",
+          "ms": 0.09999996423721313
+        },
+        {
+          "name": "tick",
+          "phase": "travel",
+          "ms": 0.40000003576278687
+        },
+        {
+          "name": "tick",
+          "phase": "travel",
+          "ms": 0.699999988079071
+        },
+        {
+          "name": "",
+          "phase": "settle",
+          "ms": 5.600000023841858
+        },
+        {
+          "name": "",
+          "phase": "settle",
+          "ms": 1.199999988079071
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 1
+        },
+        {
+          "name": "",
+          "phase": "settle",
+          "ms": 1.699999988079071
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.09999996423721313
+        },
+        {
+          "name": "",
+          "phase": "settle",
+          "ms": 2.699999988079071
+        },
+        {
+          "name": "",
+          "phase": "settle",
+          "ms": 4
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.7999999523162842
+        },
+        {
+          "name": "",
+          "phase": "settle",
+          "ms": 1.800000011920929
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.30000001192092896
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.800000011920929
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.5
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.5999999642372131
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.20000004768371582
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.09999996423721313
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.5
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.8999999761581421
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 1.199999988079071
+        },
+        {
+          "name": "tick",
+          "phase": "settle",
+          "ms": 0.20000004768371582
+        }
+      ]
+    }
+  },
+  {
+    "port": 4325,
+    "mirror": false,
+    "route": "/",
+    "initial": {
+      "mode": "svg",
+      "mounted": "true",
+      "measures": [
+        {
+          "name": "navigation:init",
+          "ms": 17.899999976158142
+        }
+      ],
+      "long": [
+        {
+          "start": 48.90000003576279,
+          "duration": 104
+        }
+      ],
+      "raf": [
+        {
+          "name": "",
+          "ms": 0
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 2.199999988079071
+        }
+      ]
+    },
+    "navigation": {
+      "mode": "svg",
+      "mounted": "true",
+      "measures": [
+        {
+          "name": "navigation:init",
+          "ms": 17.899999976158142
+        }
+      ],
+      "long": [
+        {
+          "start": 48.90000003576279,
+          "duration": 104
+        },
+        {
+          "start": 752.5,
+          "duration": 61
+        }
+      ],
+      "raf": [
+        {
+          "name": "",
+          "ms": 0
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 2.199999988079071
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 0.5
+        },
+        {
+          "name": "d",
+          "phase": "rest",
+          "ms": 2.100000023841858
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 0.5
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 1.300000011920929
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 0.800000011920929
+        },
+        {
+          "name": "",
+          "phase": "travel",
+          "ms": 2.199999988079071
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 0.5
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 0.6000000238418579
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 1.100000023841858
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 0.19999998807907104
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.9000000357627869
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.699999988079071
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.800000011920929
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.7999999523162842
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.09999996423721313
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.5
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.7000000476837158
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.6000000238418579
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.699999988079071
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.30000001192092896
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.5999999642372131
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.6000000238418579
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.7000000476837158
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.6000000238418579
+        }
+      ]
+    }
+  },
+  {
+    "port": 4325,
+    "mirror": false,
+    "route": "/writing/metric/",
+    "initial": {
+      "mode": "svg",
+      "mounted": "true",
+      "measures": [
+        {
+          "name": "navigation:init",
+          "ms": 30.600000023841858
+        }
+      ],
+      "long": [],
+      "raf": [
+        {
+          "name": "",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1.5
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1.899999976158142
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 2
+        }
+      ]
+    },
+    "navigation": {
+      "mode": "svg",
+      "mounted": "true",
+      "measures": [
+        {
+          "name": "navigation:init",
+          "ms": 30.600000023841858
+        }
+      ],
+      "long": [],
+      "raf": [
+        {
+          "name": "",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1.5
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1.899999976158142
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 2
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 0.800000011920929
+        },
+        {
+          "name": "d",
+          "phase": "rest",
+          "ms": 1.9000000357627869
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 0.3999999761581421
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 1.300000011920929
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 0.800000011920929
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 0.699999988079071
+        },
+        {
+          "name": "",
+          "phase": "travel",
+          "ms": 2.199999988079071
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 0.40000003576278687
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 0.3999999761581421
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 0.6000000238418579
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.7000000476837158
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.20000004768371582
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.6000000238418579
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.9000000357627869
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.40000003576278687
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.09999996423721313
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.20000004768371582
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 1
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.19999998807907104
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.699999988079071
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 1
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.09999996423721313
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.6000000238418579
+        }
+      ]
+    }
+  },
+  {
+    "port": 4325,
+    "mirror": true,
+    "route": "/",
+    "initial": {
+      "mode": "mirror",
+      "mounted": "true",
+      "measures": [
+        {
+          "name": "navigation:init",
+          "ms": 19.80000001192093
+        },
+        {
+          "name": "navigation:mirror-refresh",
+          "ms": 37.5
+        }
+      ],
+      "long": [
+        {
+          "start": 45.39999997615814,
+          "duration": 99
+        }
+      ],
+      "raf": [
+        {
+          "name": "",
+          "ms": 0
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 8
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 0.8999999761581421
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1.100000023841858
+        }
+      ]
+    },
+    "navigation": {
+      "mode": "mirror",
+      "mounted": "true",
+      "measures": [
+        {
+          "name": "navigation:init",
+          "ms": 19.80000001192093
+        },
+        {
+          "name": "navigation:mirror-refresh",
+          "ms": 33.200000047683716
+        }
+      ],
+      "long": [
+        {
+          "start": 45.39999997615814,
+          "duration": 99
+        }
+      ],
+      "raf": [
+        {
+          "name": "",
+          "ms": 0
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 8
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 0.8999999761581421
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1.100000023841858
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "d",
+          "phase": "rest",
+          "ms": 1.7999999523162842
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 0.800000011920929
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 0.800000011920929
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "",
+          "phase": "travel",
+          "ms": 5.100000023841858
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 0.800000011920929
+        },
+        {
+          "name": "",
+          "phase": "travel",
+          "ms": 2.600000023841858
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 0.699999988079071
+        },
+        {
+          "name": "",
+          "phase": "travel",
+          "ms": 7
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 0.19999998807907104
+        },
+        {
+          "name": "",
+          "phase": "travel",
+          "ms": 3.400000035762787
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 0.699999988079071
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.5
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.5
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.19999998807907104
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.5
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.9000000357627869
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 1
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.5999999642372131
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.19999998807907104
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 1
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.699999988079071
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.5999999642372131
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 1
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 1
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.9000000357627869
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.20000004768371582
+        }
+      ]
+    }
+  },
+  {
+    "port": 4325,
+    "mirror": true,
+    "route": "/writing/metric/",
+    "initial": {
+      "mode": "mirror",
+      "mounted": "true",
+      "measures": [
+        {
+          "name": "navigation:init",
+          "ms": 32
+        },
+        {
+          "name": "navigation:mirror-refresh",
+          "ms": 40.40000003576279
+        }
+      ],
+      "long": [
+        {
+          "start": 55.40000003576279,
+          "duration": 134
+        }
+      ],
+      "raf": [
+        {
+          "name": "",
+          "ms": 0
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 10.900000035762787
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 2
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 0.800000011920929
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 3
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1.5
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 9.199999988079071
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 0.800000011920929
+        }
+      ]
+    },
+    "navigation": {
+      "mode": "mirror",
+      "mounted": "true",
+      "measures": [
+        {
+          "name": "navigation:init",
+          "ms": 32
+        },
+        {
+          "name": "navigation:mirror-refresh",
+          "ms": 31.19999998807907
+        }
+      ],
+      "long": [
+        {
+          "start": 55.40000003576279,
+          "duration": 134
+        },
+        {
+          "start": 971.8000000119209,
+          "duration": 56
+        },
+        {
+          "start": 1092.199999988079,
+          "duration": 106
+        }
+      ],
+      "raf": [
+        {
+          "name": "",
+          "ms": 0
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 10.900000035762787
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 2
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 0.800000011920929
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 3
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 1.5
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 9.199999988079071
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 0.800000011920929
+        },
+        {
+          "name": "",
+          "phase": "rest",
+          "ms": 0.7000000476837158
+        },
+        {
+          "name": "d",
+          "phase": "rest",
+          "ms": 1.5999999642372131
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 0.699999988079071
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 0.8999999761581421
+        },
+        {
+          "name": "d",
+          "phase": "travel",
+          "ms": 0.800000011920929
+        },
+        {
+          "name": "",
+          "phase": "settle",
+          "ms": 2.600000023841858
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 1.199999988079071
+        },
+        {
+          "name": "",
+          "phase": "settle",
+          "ms": 6.300000011920929
+        },
+        {
+          "name": "",
+          "phase": "settle",
+          "ms": 0.5
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "",
+          "phase": "settle",
+          "ms": 2.400000035762787
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.699999988079071
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.6000000238418579
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.800000011920929
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.19999998807907104
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.10000002384185791
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.09999996423721313
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.5
+        },
+        {
+          "name": "d",
+          "phase": "settle",
+          "ms": 0.7999999523162842
+        }
+      ]
+    }
+  }
+]

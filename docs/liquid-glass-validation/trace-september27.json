@@ -1,0 +1,41 @@
+[
+  {
+    "start": 48.0,
+    "duration": 207.822,
+    "layout": 180.622,
+    "style": 22.519,
+    "functions": []
+  },
+  {
+    "start": 2104.0,
+    "duration": 74.926,
+    "layout": 26.015,
+    "style": 15.86,
+    "functions": [
+      {
+        "functionName": "",
+        "url": "http://localhost:4325/_astro/ClientRouter.astro_astro_type_script_index_0_lang.j56hQv-j.js"
+      },
+      {
+        "functionName": "document.addEventListener.signal",
+        "url": "http://localhost:4325/_astro/Nav.astro_astro_type_script_index_0_lang.CZsfQkRN.js"
+      },
+      {
+        "functionName": "",
+        "url": "http://localhost:4325/_astro/ClientRouter.astro_astro_type_script_index_0_lang.j56hQv-j.js"
+      },
+      {
+        "functionName": "",
+        "url": "http://localhost:4325/_astro/ClientRouter.astro_astro_type_script_index_0_lang.j56hQv-j.js"
+      },
+      {
+        "functionName": "",
+        "url": "http://localhost:4325/_astro/ClientRouter.astro_astro_type_script_index_0_lang.j56hQv-j.js"
+      },
+      {
+        "functionName": "C",
+        "url": "http://localhost:4325/_astro/Nav.astro_astro_type_script_index_0_lang.CZsfQkRN.js"
+      }
+    ]
+  }
+]

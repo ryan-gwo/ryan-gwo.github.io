@@ -1,0 +1,15 @@
+{
+  "checks": [
+    {
+      "cmd": "check",
+      "success": true
+    },
+    {
+      "cmd": "build",
+      "success": true
+    }
+  ],
+  "sameNavigationNode": true,
+  "failedOptimizerResponses": [],
+  "default": "50"
+}

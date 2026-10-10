@@ -1,5 +1,7 @@
 ---
 import "../styles/global.css";
+import "../styles/nav-glass.css";
+import { ClientRouter } from "astro:transitions";
 import Nav from "../components/Nav.astro";
 import SearchOverlay from "../components/SearchOverlay.astro";
 import { siteContent, type SiteLocale } from "../data/siteContent";
@@ -10,7 +12,6 @@ const {
   title = "Yuze Guo",
   description = "",
   locale = "en",
-  preloadSerif = false,
 } = Astro.props as {
   title?: string;
   description?: string;
@@ -72,6 +73,16 @@ const footerLocales = (Object.keys(localePrefixes) as SiteLocale[]).map((targetL
 <!doctype html>
 <html lang={locale}>
   <head>
+    <ClientRouter />
+    <script is:inline>
+      // Apply the saved material before first paint. Storage may be unavailable.
+      try {
+        const value = localStorage.getItem("nav-glass-tint");
+        if (value !== null && Number.isFinite(Number(value))) {
+          document.documentElement.style.setProperty("--glass-tint", String(Math.max(0, Math.min(100, Number(value))) / 100));
+        }
+      } catch {}
+    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
@@ -86,7 +97,7 @@ const footerLocales = (Object.keys(localePrefixes) as SiteLocale[]).map((targetL
     <link rel="preload" href="/fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin />
     {locale === "zh-cn" && <link rel="preload" href="/fonts/noto-sans-sc-site.woff2" as="font" type="font/woff2" crossorigin />}
     {locale === "zh-hk" && <link rel="preload" href="/fonts/noto-sans-hk-site.woff2" as="font" type="font/woff2" crossorigin />}
-    {preloadSerif && <link rel="preload" href="/fonts/eb-garamond-latin.woff2" as="font" type="font/woff2" crossorigin />}
+    <link rel="preload" href="/fonts/eb-garamond-latin.woff2" as="font" type="font/woff2" crossorigin />
   </head>
   <body>
     <Nav locale={locale} />
@@ -136,14 +147,18 @@ const footerLocales = (Object.keys(localePrefixes) as SiteLocale[]).map((targetL
         </div>
       </div>
     </footer>
+    <div class="nav-backdrop-mirror" aria-hidden="true" inert transition:persist="nav-backdrop"></div>
   </body>
 </html>
 
-<script is:inline>
+<script is:inline data-astro-rerun>
   (() => {
+    window.__backTopAbort?.abort();
+    const lifecycle = new AbortController();
+    window.__backTopAbort = lifecycle;
     const button = document.querySelector(".back-to-top");
     if (!button) return;
-    window.addEventListener("scroll", () => button.classList.toggle("is-visible", window.scrollY > 520), { passive: true });
+    window.addEventListener("scroll", () => button.classList.toggle("is-visible", window.scrollY > 520), { passive: true, signal: lifecycle.signal });
     button.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
   })();
 </script>

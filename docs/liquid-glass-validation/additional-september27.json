@@ -1,0 +1,104 @@
+[
+  {
+    "mirror": false,
+    "failedFetchFallback": true,
+    "blocked": 1,
+    "reducedTransparency": true,
+    "scrollDoesNotReclone": true
+  },
+  {
+    "mirror": true,
+    "failedFetchFallback": true,
+    "blocked": 1,
+    "reducedTransparency": true,
+    "scrollDoesNotReclone": true
+  },
+  {
+    "devOptimizer": [
+      {
+        "status": 200,
+        "url": "http://localhost:4321/node_modules/.vite/dev/deps/chunk-EVUXK6DF.js?v=7379adfb"
+      },
+      {
+        "status": 200,
+        "url": "http://localhost:4321/node_modules/.vite/dev/deps/chunk-5WRI5ZAA.js?v=7379adfb"
+      },
+      {
+        "status": 200,
+        "url": "http://localhost:4321/node_modules/.vite/dev/deps/chunk-4WAI22HH.js?v=7379adfb"
+      },
+      {
+        "status": 200,
+        "url": "http://localhost:4321/node_modules/.vite/dev/deps/astro_virtual-modules_transitions-types__js.js?v=7379adfb"
+      },
+      {
+        "status": 200,
+        "url": "http://localhost:4321/node_modules/.vite/dev/deps/astro_virtual-modules_transitions-router__js.js?v=7379adfb"
+      },
+      {
+        "status": 200,
+        "url": "http://localhost:4321/node_modules/.vite/dev/deps/astro_virtual-modules_transitions-events__js.js?v=7379adfb"
+      },
+      {
+        "status": 200,
+        "url": "http://localhost:4321/node_modules/.vite/dev/deps/astro_virtual-modules_transitions-swap-functions__js.js?v=7379adfb"
+      },
+      {
+        "status": 200,
+        "url": "http://localhost:4321/node_modules/.vite/dev/deps/chunk-HQ234HXP.js?v=7379adfb"
+      },
+      {
+        "status": 200,
+        "url": "http://localhost:4321/node_modules/.vite/dev/deps/chunk-PYPM3YLD.js?v=7379adfb"
+      },
+      {
+        "status": 200,
+        "url": "http://localhost:4321/node_modules/.vite/dev/deps/astro-SDMSMIAB.js?v=7379adfb"
+      },
+      {
+        "status": 200,
+        "url": "http://localhost:4321/node_modules/.vite/dev/deps/audit-OZBDFUHU.js?v=7379adfb"
+      },
+      {
+        "status": 200,
+        "url": "http://localhost:4321/node_modules/.vite/dev/deps/xray-5CHI4AI4.js?v=7379adfb"
+      },
+      {
+        "status": 200,
+        "url": "http://localhost:4321/node_modules/.vite/dev/deps/settings-DIQC5PG2.js?v=7379adfb"
+      },
+      {
+        "status": 200,
+        "url": "http://localhost:4321/node_modules/.vite/dev/deps/toolbar-MAH3YWXG.js?v=7379adfb"
+      },
+      {
+        "status": 200,
+        "url": "http://localhost:4321/node_modules/.vite/dev/deps/ui-library-VAYYVN5A.js?v=7379adfb"
+      },
+      {
+        "status": 200,
+        "url": "http://localhost:4321/node_modules/.vite/dev/deps/chunk-EP3ZY3FF.js?v=7379adfb"
+      },
+      {
+        "status": 200,
+        "url": "http://localhost:4321/node_modules/.vite/dev/deps/chunk-2D4DPG4B.js?v=7379adfb"
+      },
+      {
+        "status": 200,
+        "url": "http://localhost:4321/node_modules/.vite/dev/deps/chunk-2YJ7EFPO.js?v=7379adfb"
+      },
+      {
+        "status": 200,
+        "url": "http://localhost:4321/node_modules/.vite/dev/deps/chunk-G5CHKELR.js?v=7379adfb"
+      },
+      {
+        "status": 200,
+        "url": "http://localhost:4321/node_modules/.vite/dev/deps/chunk-KQPJAKKQ.js?v=7379adfb"
+      },
+      {
+        "status": 200,
+        "url": "http://localhost:4321/node_modules/.vite/dev/deps/chunk-TZHVJ7MY.js?v=7379adfb"
+      }
+    ]
+  }
+]

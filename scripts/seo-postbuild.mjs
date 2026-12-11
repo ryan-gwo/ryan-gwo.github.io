@@ -45,7 +45,7 @@ const writeUrlSet = async (outputPath, urlList) => {
 };
 
 const localeSitemaps = {
-  'en/sitemap.xml': (url) => !url.startsWith(`${site}/zh-cn/`) && !url.startsWith(`${site}/zh-hk/`),
+  'sitemap-en.xml': (url) => !url.startsWith(`${site}/zh-cn/`) && !url.startsWith(`${site}/zh-hk/`),
   'zh-cn/sitemap.xml': (url) => url.startsWith(`${site}/zh-cn/`),
   'zh-hk/sitemap.xml': (url) => url.startsWith(`${site}/zh-hk/`),
 };

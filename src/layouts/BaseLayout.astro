@@ -4,6 +4,7 @@ import "../styles/nav-glass.css";
 import { ClientRouter } from "astro:transitions";
 import Nav from "../components/Nav.astro";
 import SearchOverlay from "../components/SearchOverlay.astro";
+import { profile } from "../data/profile";
 import { siteContent, type SiteLocale } from "../data/siteContent";
 import { getCompetitionBasePath, localePrefixes } from "../data/competitionResources";
 import { getLocaleAlternates, localizedRoute } from "../utils/routes";
@@ -34,14 +35,9 @@ const footerGroups = [
     title: footerText.academic,
     links: [
       { label: footerText.research, href: localizedRoute("research", locale) },
+      { label: footerText.projects, href: localizedRoute("projects", locale) },
+      { label: footerText.notes, href: localizedRoute("notes", locale) },
       { label: footerText.cv, href: localizedRoute("cv", locale) },
-    ],
-  },
-  {
-    title: footerText.writing,
-    links: [
-      { label: footerText.selectedWriting, href: localizedRoute("writings", locale) },
-      { label: footerText.interests, href: localizedRoute("interests", locale) },
     ],
   },
   {
@@ -56,9 +52,9 @@ const footerGroups = [
   {
     title: footerText.connect,
     links: [
-      { label: footerText.email, href: "mailto:guoyuze@whu.edu.cn" },
-      { label: "GitHub", href: "https://github.com/ryan-gwo", external: true },
-      { label: footerText.sourceCode, href: "https://github.com/ryan-gwo/ryan-gwo.github.io", external: true },
+      { label: footerText.email, href: `mailto:${profile.email}` },
+      { label: "GitHub", href: profile.github, external: true },
+      { label: footerText.sourceCode, href: profile.repo, external: true },
     ],
   },
 ];

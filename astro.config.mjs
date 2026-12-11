@@ -17,7 +17,7 @@ export default defineConfig({
       },
     },
     sitemap({
-      filter: (page) => !new URL(page).pathname.endsWith('/publications/'),
+      filter: (page) => !/\/(?:publications|writings|writing\/metric)\/?$/.test(new URL(page).pathname),
     }),
   ],
   i18n: {

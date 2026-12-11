@@ -136,7 +136,7 @@ export function createSelection(panel: HTMLElement, reducedMotion: MediaQueryLis
     const links = [...container.querySelectorAll<HTMLAnchorElement>('a[data-route]')];
     const link = links.filter(link => {
       const path = new URL(link.href).pathname;
-      return url.pathname === path || (link.dataset.route !== 'home' && (url.pathname.startsWith(path) || (link.dataset.route === 'writings' && url.pathname.startsWith(path.replace('/writings/', '/writing/')))));
+      return url.pathname === path || (link.dataset.route !== 'home' && url.pathname.startsWith(path));
     }).sort((a, b) => b.pathname.length - a.pathname.length)[0];
     if (!link || link.dataset.route === committed) {
       if (pending) { pending = false; move(committed); }

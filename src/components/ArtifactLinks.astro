@@ -1,0 +1,11 @@
+---
+import { getArtifactLinks, type ArtifactLink } from "../data/artifacts";
+import type { SiteLocale } from "../utils/routes";
+
+const { artifacts, locale } = Astro.props as { artifacts: ArtifactLink[]; locale: SiteLocale };
+const links = getArtifactLinks(artifacts, locale);
+---
+
+{links.map(({ href, label, download, target }) => (
+  <a class="button button-secondary artifact-link" href={href} download={download} target={target} rel={target ? "noreferrer" : undefined}>{label}</a>
+))}

@@ -1,0 +1,15 @@
+---
+import { getCollection } from "astro:content";
+import NoteDetailPage from "../../../components/NoteDetailPage.astro";
+import { hasDetailRoute } from "../../../utils/routes";
+
+export async function getStaticPaths() {
+  const entries = await getCollection("notes", ({ data }) =>
+    data.locale === "zh-cn" && hasDetailRoute("note", "zh-cn", data.slug));
+  return entries.map((entry) => ({ params: { slug: entry.data.slug }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+---
+
+<NoteDetailPage entry={entry} locale="zh-cn" />

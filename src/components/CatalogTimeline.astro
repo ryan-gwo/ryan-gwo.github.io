@@ -1,0 +1,87 @@
+---
+import ArtifactLinks from "./ArtifactLinks.astro";
+import Icon from "./Icon.astro";
+import { siteContent, type SiteLocale } from "../data/siteContent";
+import { getRelatedLinks, type CatalogCategory, type CatalogEntry } from "../utils/catalog";
+
+const { entries, locale, categories = [], headingLevel = 2, emptyText, relatedNotes = [] } = Astro.props as {
+  entries: CatalogEntry[];
+  locale: SiteLocale;
+  categories?: CatalogCategory[];
+  headingLevel?: 2 | 3;
+  emptyText?: string;
+  relatedNotes?: CatalogEntry[];
+};
+const Heading = headingLevel === 2 ? "h2" : "h3";
+const copy = siteContent[locale].catalog;
+---
+
+<div data-filter-group>
+  {categories.length > 0 && (
+    <div class="catalog-filters" aria-label={copy.filterLabel} role="group" data-filter-controls hidden>
+      <button type="button" data-filter="all" aria-pressed="true">{copy.all}</button>
+      {categories.map((category) => (
+        <button type="button" data-filter={category} aria-pressed="false">{copy.filters[category]}</button>
+      ))}
+    </div>
+  )}
+  {entries.length === 0 ? <p class="catalog-empty">{emptyText}</p> : (
+    <div class="catalog-timeline">
+      {entries.map((entry) => {
+        const related = [
+          ...getRelatedLinks(locale, entry.relatedResearchId, entry.relatedProjectId),
+          ...relatedNotes.filter((note) => note.relatedProjectId === entry.id),
+        ];
+        return (
+          <article class="catalog-card" id={entry.id} data-category={entry.category}>
+            <div class="catalog-card__meta">
+              <span>{copy.kinds[entry.category]}</span>
+              <time datetime={entry.date}>{entry.dateText}</time>
+            </div>
+            <div class="catalog-card__body">
+              <Heading class="catalog-card__title">{entry.title}</Heading>
+              {entry.context && <p class="catalog-card__context">{entry.context}</p>}
+              <p>{entry.summary}</p>
+              {entry.tags.length > 0 && <ul class="content-tags">{entry.tags.map((tag) => <li>{tag}</li>)}</ul>}
+              {(entry.artifacts.length > 0 || entry.detailHref || related.length > 0) && (
+                <div class="actions catalog-card__actions">
+                  <ArtifactLinks artifacts={entry.artifacts} locale={locale} />
+                  {entry.detailHref && (
+                    <a class="text-link" href={entry.detailHref} aria-label={`${copy.details} · ${entry.title}`}>{copy.details}<Icon name="chevron.right" /></a>
+                  )}
+                  {related.map(({ title, href }) => <a class="text-link" href={href}>{title}<Icon name="chevron.right" /></a>)}
+                </div>
+              )}
+            </div>
+          </article>
+        );
+      })}
+    </div>
+  )}
+  {entries.length > 0 && categories.length > 0 && (
+    <p class="catalog-empty" data-filter-empty role="status" hidden>{copy.noMatches}</p>
+  )}
+</div>
+
+<script>
+  document.addEventListener("astro:page-load", () => {
+    for (const group of document.querySelectorAll<HTMLElement>("[data-filter-group]")) {
+      const controls = group.querySelector<HTMLElement>("[data-filter-controls]");
+      if (!controls || !controls.hidden) continue;
+
+      const buttons = [...controls.querySelectorAll<HTMLButtonElement>("[data-filter]")];
+      const cards = [...group.querySelectorAll<HTMLElement>("[data-category]")];
+      const empty = group.querySelector<HTMLElement>("[data-filter-empty]");
+
+      for (const button of buttons) {
+        button.addEventListener("click", () => {
+          const selected = button.dataset.filter;
+          for (const choice of buttons) choice.setAttribute("aria-pressed", String(choice === button));
+          for (const card of cards) card.hidden = selected !== "all" && card.dataset.category !== selected;
+          if (empty) empty.hidden = cards.some((card) => !card.hidden);
+        });
+      }
+      controls.hidden = false;
+    }
+  });
+</script>

@@ -1,0 +1,20 @@
+---
+import { siteContent, type SiteLocale } from "../data/siteContent";
+import { localizedPath, localizedRoute } from "../utils/routes";
+
+const { locale, metric = false } = Astro.props as { locale: SiteLocale; metric?: boolean };
+const destination = metric ? localizedPath("note", locale, { slug: "metric" }) : localizedRoute("notes", locale);
+const title = siteContent[locale].notes.title;
+---
+
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex,follow" />
+    <meta http-equiv="refresh" content={`0; url=${destination}`} />
+    <link rel="canonical" href={new URL(destination, Astro.site)} />
+    <title>{title}</title>
+  </head>
+  <body><a href={destination}>{title}</a></body>
+</html>

@@ -1,0 +1,25 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import CatalogTimeline from "./CatalogTimeline.astro";
+import { siteContent, type SiteLocale } from "../data/siteContent";
+import { getNoteCards, getProjectCards } from "../utils/catalog";
+
+const { locale } = Astro.props as { locale: SiteLocale };
+const copy = siteContent[locale].projects;
+const entries = getProjectCards(locale);
+const relatedNotes = entries.length > 0 ? await getNoteCards(locale) : [];
+---
+
+<BaseLayout title={copy.title} description={copy.description} locale={locale} preloadSerif>
+  <section class="page-hero page-hero-compact">
+    <div class="container page-hero-inner">
+      <h1>{copy.title}</h1>
+      <p class="page-lead">{copy.description}</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container-wide">
+      <CatalogTimeline entries={entries} locale={locale} categories={["coursework", "code"]} emptyText={copy.empty} relatedNotes={relatedNotes} />
+    </div>
+  </section>
+</BaseLayout>

@@ -1,34 +1,54 @@
 ---
 import Icon from "./Icon.astro";
-import { competitionResources, getCompetitionBasePath, getEditionPath, type ResourceLocale } from "../data/competitionResources";
-import { localizedRoute, type SiteLocale } from "../utils/routes";
+import { competitionResources, getCompetitionBasePath, getEditionPath } from "../data/competitionResources";
+import { research } from "../data/research";
+import { getNoteCards, getProjectCards } from "../utils/catalog";
+import { siteContent } from "../data/siteContent";
+import { getEntryAnchor, localizedRoute, type SiteLocale } from "../utils/routes";
 
 const { locale = "en" } = Astro.props as { locale?: SiteLocale };
 const copy = {
-  en: { placeholder: "Search pages, writing, and resources", empty: "No results found.", close: "Close search", page: "Page", resource: "Resource" },
-  "zh-cn": { placeholder: "搜索页面、写作与资源", empty: "没有找到结果。", close: "关闭搜索", page: "页面", resource: "资源" },
-  "zh-hk": { placeholder: "搜尋頁面、寫作與資源", empty: "未找到結果。", close: "關閉搜尋", page: "頁面", resource: "資源" },
+  en: { placeholder: "Search research, projects, notes, and resources", empty: "No results found.", close: "Close search", page: "Page", resource: "Resource", research: "Research" },
+  "zh-cn": { placeholder: "搜索研究、项目、笔记与资源", empty: "没有找到结果。", close: "关闭搜索", page: "页面", resource: "资源", research: "研究" },
+  "zh-hk": { placeholder: "搜尋研究、項目、筆記與資源", empty: "未找到結果。", close: "關閉搜尋", page: "頁面", resource: "資源", research: "研究" },
 }[locale];
+const site = siteContent[locale];
 
 const routeEntries = [
   { route: "home" as const, title: { en: "Home", "zh-cn": "首页", "zh-hk": "首頁" }[locale], description: { en: "Academic homepage and overview.", "zh-cn": "学术主页与概览。", "zh-hk": "學術主頁與概覽。" }[locale], kind: copy.page },
-  { route: "research" as const, title: { en: "Research", "zh-cn": "研究", "zh-hk": "研究" }[locale], description: { en: "Research directions and current focus.", "zh-cn": "研究方向与当前关注问题。", "zh-hk": "研究方向與當前關注問題。" }[locale], kind: copy.page },
-  { route: "writings" as const, title: { en: "Selected Writing", "zh-cn": "精选写作", "zh-hk": "精選寫作" }[locale], description: { en: "Curated notes and essays.", "zh-cn": "精选笔记与文章。", "zh-hk": "精選筆記與文章。" }[locale], kind: copy.page },
+  { route: "research" as const, title: site.research.title, description: site.research.description, kind: copy.page },
+  { route: "projects" as const, title: site.projects.title, description: site.projects.description, kind: copy.page },
+  { route: "notes" as const, title: site.notes.title, description: site.notes.description, kind: copy.page },
   { route: "cv" as const, title: { en: "CV", "zh-cn": "简历", "zh-hk": "履歷" }[locale], description: { en: "Curriculum Vitae and background.", "zh-cn": "个人履历与经历。", "zh-hk": "個人履歷與經歷。" }[locale], kind: copy.page },
-  { route: "interests" as const, title: { en: "Interests", "zh-cn": "兴趣", "zh-hk": "興趣" }[locale], description: { en: "Reading, observing, and life beyond research.", "zh-cn": "研究之外的阅读、观测与日常。", "zh-hk": "研究之外的閱讀、觀測與日常。" }[locale], kind: copy.page },
   { route: "resources" as const, title: { en: "Resources", "zh-cn": "资源库", "zh-hk": "資源庫" }[locale], description: { en: "Astronomy competition archive.", "zh-cn": "天文竞赛资料归档。", "zh-hk": "天文競賽資料歸檔。" }[locale], kind: copy.resource },
 ].map((entry) => ({ ...entry, href: localizedRoute(entry.route, locale), keywords: `${entry.title} ${entry.description}` }));
 
-const competitionEntries = Object.values(competitionResources[locale as ResourceLocale] ?? {}).flatMap((competition) => [
+const researchEntries = research.map((project) => ({
+  href: getEntryAnchor("research", locale, project.id),
+  title: project.title[locale],
+  description: project.summary[locale],
+  kind: copy.research,
+  keywords: [project.id, project.period[locale], project.status?.[locale], project.context[locale], ...project.tags[locale]].join(" "),
+}));
+
+const catalogEntries = [...getProjectCards(locale), ...await getNoteCards(locale)].map((entry) => ({
+  href: entry.href,
+  title: entry.title,
+  description: entry.summary,
+  kind: site.catalog.kinds[entry.category],
+  keywords: [entry.id, entry.context, entry.dateText, ...entry.tags].join(" "),
+}));
+
+const competitionEntries = Object.values(competitionResources[locale]).flatMap((competition) => [
   {
-    href: getCompetitionBasePath(locale as ResourceLocale, competition.slug),
+    href: getCompetitionBasePath(locale, competition.slug),
     title: competition.title,
     description: competition.description,
     kind: copy.resource,
     keywords: `${competition.title} ${competition.description} ${competition.slug}`,
   },
   ...competition.editions.map((edition) => ({
-    href: getEditionPath(locale as ResourceLocale, competition.slug, edition),
+    href: getEditionPath(locale, competition.slug, edition),
     title: edition.label,
     description: edition.summary ?? competition.description,
     kind: copy.resource,
@@ -36,7 +56,7 @@ const competitionEntries = Object.values(competitionResources[locale as Resource
   })),
 ]);
 
-const fallbackEntries = [...routeEntries, ...competitionEntries];
+const fallbackEntries = [...routeEntries, ...researchEntries, ...catalogEntries, ...competitionEntries];
 ---
 
 <dialog class="search-overlay" id="site-search-overlay" aria-labelledby="site-search-title" data-search-locale={locale}>
@@ -78,13 +98,14 @@ const fallbackEntries = [...routeEntries, ...competitionEntries];
     let activeIndex = 0;
 
     const normalize = (value) => value.toString().toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
+    const escapeHtml = (value) => value.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
     const render = (entries) => {
       results.innerHTML = entries.map((entry) => `
         <li class="search-results__item">
-          <a class="search-results__link" href="${entry.href}">
-            <span class="search-results__title">${entry.title}</span>
-            <span class="search-results__description">${entry.description ?? ""}</span>
-            <span class="search-results__meta"><span>${entry.kind ?? copy.page}</span><span>${entry.href}</span></span>
+          <a class="search-results__link" href="${escapeHtml(entry.href)}">
+            <span class="search-results__title">${escapeHtml(entry.title)}</span>
+            <span class="search-results__description">${entry.excerpt ?? escapeHtml(entry.description ?? "")}</span>
+            <span class="search-results__meta"><span>${escapeHtml(entry.kind ?? copy.page)}</span><span>${escapeHtml(entry.href)}</span></span>
           </a>
         </li>
       `).join("");
@@ -119,12 +140,18 @@ const fallbackEntries = [...routeEntries, ...competitionEntries];
         fallbackSearch(query);
         return;
       }
-      const searchResult = await index.search(query, { filters: { language: overlay.dataset.searchLocale } });
-      const entries = await Promise.all(searchResult.results.slice(0, 24).map(async (result) => {
-        const data = await result.data();
-        return { href: data.url, title: data.meta?.title ?? data.url, description: data.excerpt ?? "", kind: copy.page };
-      }));
-      render(entries);
+      try {
+        const searchResult = await index.search(query, { filters: { language: overlay.dataset.searchLocale } });
+        const entries = await Promise.all(searchResult.results.slice(0, 24).map(async (result) => {
+          const data = await result.data();
+          return { href: data.url, title: data.meta?.title ?? data.url, excerpt: data.excerpt, kind: copy.page };
+        }));
+        if (query !== input.value.trim()) return;
+        if (entries.length > 0) render(entries);
+        else fallbackSearch(query);
+      } catch {
+        if (query === input.value.trim()) fallbackSearch(query);
+      }
     };
 
     const setOpen = (open) => {

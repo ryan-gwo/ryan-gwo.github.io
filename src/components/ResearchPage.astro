@@ -1,11 +1,15 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Icon from "./Icon.astro";
+import ArtifactLinks from "./ArtifactLinks.astro";
+import { research } from "../data/research";
+import { getNoteCards } from "../utils/catalog";
 import { siteContent, type SiteLocale } from "../data/siteContent";
 import { localizedRoute } from "../utils/routes";
 
 const { locale } = Astro.props as { locale: SiteLocale };
 const copy = siteContent[locale].research;
+const notes = await getNoteCards(locale);
 ---
 
 <BaseLayout title={copy.title} description={copy.description} locale={locale} preloadSerif>
@@ -14,51 +18,42 @@ const copy = siteContent[locale].research;
       <h1>{copy.title}</h1>
       <p class="page-lead">{copy.description}</p>
       <div class="actions">
-        <a class="button button-primary" href={localizedRoute("writings", locale)}>{copy.writingCta}<Icon name="chevron.right" /></a>
+        <a class="button button-primary" href={localizedRoute("notes", locale)}>{copy.notesCta}<Icon name="chevron.right" /></a>
         <a class="text-link" href={localizedRoute("cv", locale)}>{copy.cvCta}<Icon name="chevron.right" /></a>
       </div>
     </div>
   </section>
 
-  <section class="narrative-band">
-    <div class="container-wide">
-      <header class="narrative-band__header">
-        <div><h2>{copy.areasTitle}</h2></div>
-        <p>{copy.areasIntro}</p>
-      </header>
-      <div class="narrative-rows">
-        {copy.areas.map((area, index) => (
-          <article class="narrative-row">
-            <span class="narrative-row__number">{String(index + 1).padStart(2, "0")}</span>
-            <h3>{area.title}</h3>
-            <p>{area.description}</p>
-          </article>
-        ))}
-      </div>
-    </div>
-  </section>
-
   <section class="section section-muted">
-    <div class="container-wide split-heading-layout">
-      <header>
-        <h2>{copy.questionsTitle}</h2>
-        <p class="section-intro">{copy.questionsIntro}</p>
-      </header>
-      <ol class="question-list">
-        {copy.questions.map((question) => <li>{question}</li>)}
-      </ol>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container-wide related-panel">
-      <div>
-        <h2>{copy.relatedTitle}</h2>
-        <p>{copy.relatedDescription}</p>
-      </div>
-      <div class="actions">
-        <a class="text-link" href={localizedRoute("writings", locale)}>{copy.writingCta}<Icon name="chevron.right" /></a>
-        <a class="text-link" href={localizedRoute("resources", locale)}>{copy.resourcesCta}<Icon name="chevron.right" /></a>
+    <div class="container-wide">
+      <header class="section-heading"><h2>{copy.projectTitle}</h2></header>
+      <div class="project-list">
+        {research.map((project) => {
+          const related = notes.filter((note) => note.relatedResearchId === project.id);
+          return (
+            <article class="project-row" id={project.id}>
+              <div class="project-meta">
+                <span>{project.period[locale]}</span>
+                {project.status && <span>{project.status[locale]}</span>}
+              </div>
+              <div class="project-body">
+                <h3>{project.title[locale]}</h3>
+                <p class="project-context">{project.context[locale]}</p>
+                <p>{project.summary[locale]}</p>
+                {project.highlights && project.highlights.length > 0 && (
+                  <ul class="project-highlights">{project.highlights.map((highlight) => <li>{highlight[locale]}</li>)}</ul>
+                )}
+                {project.tags[locale].length > 0 && <ul class="content-tags">{project.tags[locale].map((tag) => <li>{tag}</li>)}</ul>}
+                {((project.links?.length ?? 0) > 0 || related.length > 0) && (
+                  <div class="actions">
+                    <ArtifactLinks artifacts={project.links ?? []} locale={locale} />
+                    {related.map(({ href, title }) => <a class="text-link" href={href}>{title}<Icon name="chevron.right" /></a>)}
+                  </div>
+                )}
+              </div>
+            </article>
+          );
+        })}
       </div>
     </div>
   </section>

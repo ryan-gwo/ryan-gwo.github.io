@@ -12,17 +12,15 @@ const localeEntries = getLocaleAlternates(Astro.url.pathname, Astro.site ?? new 
 }));
 const localeShortLabels: Record<SiteLocale, string> = { en: "EN", "zh-cn": "简", "zh-hk": "繁" };
 const navItems = [
-  { route: "research" as const, label: text.research },
-  { route: "cv" as const, label: text.cv },
-  { route: "writings" as const, label: text.writing },
-  { route: "interests" as const, label: text.interests },
-  { route: "resources" as const, label: text.resources },
-];
+  { route: "research", label: text.research },
+  { route: "projects", label: text.projects },
+  { route: "notes", label: text.notes },
+  { route: "cv", label: text.cv },
+  { route: "resources", label: text.resources },
+] as const;
 const base = localizedRoute("home", locale);
-const isActive = (route: "research" | "cv" | "writings" | "interests" | "resources") => {
-  const path = localizedRoute(route, locale);
-  return currentPath === path || currentPath.startsWith(path) || (route === "writings" && currentPath.startsWith(path.replace("/writings/", "/writing/")));
-};
+const isActive = (route: typeof navItems[number]["route"]) =>
+  currentPath.startsWith(localizedRoute(route, locale));
 const appearance = {
   en: { settings: "Language and appearance", title: "Glass appearance", clear: "Clear", tinted: "Tinted", reset: "Use default", note: "Your accessibility settings take priority." },
   "zh-cn": { settings: "语言与外观", title: "玻璃外观", clear: "通透", tinted: "浓色", reset: "使用默认值", note: "优先遵循你的辅助功能设置。" },

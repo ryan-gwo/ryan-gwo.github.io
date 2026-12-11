@@ -1,3 +1,4 @@
+import { isLegacyRedirect } from "./redirects";
 import {
   competitionResources,
   getCompetitionBasePath,
@@ -13,10 +14,10 @@ export type RouteId =
   | "home"
   | "research"
   | "cv"
-  | "writings"
-  | "writing"
-  | "writingMetric"
-  | "interests"
+  | "projects"
+  | "project"
+  | "notes"
+  | "note"
   | "resources"
   | "training"
   | "publications";
@@ -31,27 +32,74 @@ const routePaths: Record<RouteId, string> = {
   home: "/",
   research: "/research/",
   cv: "/cv/",
-  writings: "/writings/",
-  writing: "/writing/",
-  writingMetric: "/writing/metric/",
-  interests: "/interests/",
+  projects: "/projects/",
+  project: "/projects/",
+  notes: "/notes/",
+  note: "/notes/",
   resources: "/resources/",
   training: "/resources/training/",
   publications: "/publications/",
 };
 
-const staticRoutes = Object.keys(import.meta.glob("../pages/**/*.{astro,md,mdx}", { eager: true }))
+const staticRoutes = Object.keys(import.meta.glob("../pages/**/*.{astro,md,mdx}"))
   .filter((filePath) => !filePath.includes("["))
   .map((filePath) => {
     const route = filePath.replace("../pages", "").replace(/\.(astro|mdx?|md)$/i, "");
     return normalizeRoute(route.replace(/\/index$/, ""));
   })
-  .filter((route) => !route.endsWith("/publications/"));
+  .filter((route) => !isLegacyRedirect(route));
 
 export const knownRoutes = new Set<string>(staticRoutes);
 
-for (const locale of Object.keys(localePrefixes) as SiteLocale[]) {
-  knownRoutes.add(normalizeRoute(`${localePrefixes[locale]}/writing/metric/`));
+type DetailRoute = "project" | "note";
+type DetailModule = {
+  frontmatter: { locale: SiteLocale; slug: string; translationKey: string };
+  rawContent: () => string;
+};
+
+const detailModules = {
+  project: import.meta.glob<DetailModule>("../content/projects/**/*.md", { eager: true }),
+  note: import.meta.glob<DetailModule>("../content/notes/**/*.md", { eager: true }),
+};
+const locales = Object.keys(localePrefixes) as SiteLocale[];
+const detailPath = (kind: DetailRoute, locale: SiteLocale, slug: string) =>
+  normalizeRoute(`${localePrefixes[locale]}${routePaths[kind]}${slug}/`);
+const translationsByRoute = new Map<string, Record<SiteLocale, string>>();
+
+for (const kind of ["project", "note"] as const) {
+  const translations = new Map<string, Partial<Record<SiteLocale, string>>>();
+  const seenPaths = new Set<string>();
+  for (const { frontmatter: { locale, slug, translationKey }, rawContent } of Object.values(detailModules[kind])) {
+    if (!rawContent().trim()) continue;
+
+    const path = detailPath(kind, locale, slug);
+    const group = translations.get(translationKey) ?? {};
+    if (group[locale] || seenPaths.has(path)) {
+      throw new Error(`Duplicate ${kind} route or translation: ${path} (${translationKey})`);
+    }
+    group[locale] = path;
+    translations.set(translationKey, group);
+    seenPaths.add(path);
+  }
+
+  for (const group of translations.values()) {
+    if (!group.en || !group["zh-cn"] || !group["zh-hk"]) continue;
+    const complete = { en: group.en, "zh-cn": group["zh-cn"], "zh-hk": group["zh-hk"] };
+    for (const path of Object.values(complete)) {
+      translationsByRoute.set(path, complete);
+      knownRoutes.add(path);
+    }
+  }
+}
+
+export const hasDetailRoute = (kind: DetailRoute, locale: SiteLocale, slug: string) =>
+  translationsByRoute.has(detailPath(kind, locale, slug));
+
+export const getDetailPath = (kind: DetailRoute, locale: SiteLocale, slug: string) =>
+  translationsByRoute.get(detailPath(kind, "en", slug))?.[locale]
+  ?? translationsByRoute.get(detailPath(kind, locale, slug))?.[locale];
+
+for (const locale of locales) {
   for (const competition of Object.values(competitionResources[locale])) {
     knownRoutes.add(normalizeRoute(getCompetitionBasePath(locale, competition.slug)));
     for (const edition of competition.editions) {
@@ -84,6 +132,9 @@ const stripLocalePrefix = (pathname: string) => {
 };
 
 export const exactLocalizedPath = (pathname: string, targetLocale: SiteLocale) => {
+  const detail = translationsByRoute.get(normalizeRoute(pathname));
+  if (detail) return detail[targetLocale];
+
   const pathWithoutLocale = stripLocalePrefix(pathname);
   const prefix = getLocalePrefix(targetLocale);
   return normalizeRoute(`${prefix}${pathWithoutLocale}`);
@@ -100,9 +151,9 @@ export const localizedPath = (
   targetLocale: SiteLocale,
   params: RouteParams = {},
 ) => {
-  if (route === "writing") {
-    if (!params.slug) throw new Error("A writing slug is required.");
-    return normalizeRoute(`${getLocalePrefix(targetLocale)}/writing/${params.slug}/`);
+  if (route === "project" || route === "note") {
+    if (!params.slug) throw new Error(`A ${route} slug is required.`);
+    return detailPath(route, targetLocale, params.slug);
   }
 
   if (params.competition && params.edition) {
@@ -119,12 +170,14 @@ export const localizedPath = (
 
 export const localizedRoute = (route: RouteId, targetLocale: SiteLocale) => localizedPath(route, targetLocale);
 
+export const getEntryAnchor = (section: "research" | "projects" | "notes", locale: SiteLocale, id: string) =>
+  `${localizedRoute(section, locale)}#${id}`;
+
 export const getLocaleAlternates = (pathname: string, site: URL) => {
-  return (Object.keys(localePrefixes) as SiteLocale[])
-    .map((locale) => {
+  return locales
+    .flatMap((locale) => {
       const path = exactLocalizedPath(pathname, locale);
-      return { locale, path, href: new URL(path, site).toString() };
+      return path && knownRoutes.has(path) ? [{ locale, path, href: new URL(path, site).toString() }] : [];
     })
-    .filter((alternate) => knownRoutes.has(alternate.path))
     .filter((alternate, index, entries) => entries.findIndex((entry) => entry.href === alternate.href) === index);
 };
